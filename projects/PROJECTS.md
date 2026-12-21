@@ -42,12 +42,17 @@
 
 | Agent Divar | [agent-divar](https://github.com/mydsoftware/agent-divar) | IDEA-0038 | نرم‌افزار دسکتاپ مدیریت کمپین‌ها، سرنخ‌ها و پیگیری آگهی‌های دیوار. |
 
+| Estelamat | [estelamat](https://github.com/mydsoftware/estelamat) | IDEA-0039 | ابزار پایتونی استعلام اطلاعات ملک با کد پستی. |
+| WP AI OS | [wp-ai-os](https://github.com/mydsoftware/wp-ai-os) | IDEA-0040 | افزونه WordPress؛ جزئیات محصول به دلیل نبود README نیازمند تکمیل است. |
+| Kids Alphabet Numbers Audio | [kids-alphabet-numbers-audio](https://github.com/mydsoftware/kids-alphabet-numbers-audio) | IDEA-0041 | وب‌اپ آموزشی کودک برای الفبا، اعداد و فعالیت‌های تعاملی؛ شرح موقت بر اساس تاریخچه Commitها. |
+| Cabinet | [cabinet](https://github.com/mydsoftware/cabinet) | IDEA-0042 | محاسبه‌گر قیمت کابینت‌سازی با مدیریت قیمت و ابعاد پایه. |
+
 ## مخازن خارج از فهرست پروژه‌های ایده‌محور
 این مخازن در بازبینی فعلی به‌عنوان پروژه مستقل قابل ثبت تشخیص داده نشدند یا اطلاعات کافی برای طبقه‌بندی نداشتند:
 - مخازن فورک/منبع/وابستگی یا ابزارهای عمومی: `openui`، `free-claude-code`، `freebuff-skills`، `docker-ubuntu-free`.
 - مخزن خالی یا بدون محتوای قابل بررسی: `pptx`.
 - مخازن با نام‌های عددی و شناسه‌ای که از نام و README ماهیت پروژه مستقلی مشخص نمی‌شود.
-- مخازن فاقد README یا با مستندات ناکافی: `estelamat`، `wp-ai-os`، `kids-alphabet-numbers-audio`، `cabinet`؛ تا زمان بررسی فایل‌ها و هدفشان در فهرست ایده‌های تأییدشده وارد نشده‌اند.
+- مخازن فاقد README یا با مستندات ناکافی که با بررسی تاریخچه Commitها به‌عنوان پروژه ثبت شدند: `estelamat`، `wp-ai-os`، `kids-alphabet-numbers-audio`، `cabinet`؛ شرح برخی از آن‌ها موقت است و باید تکمیل شود.
 
 ## قواعد ارتباط
 - هر پروژه می‌تواند به چند ایده مرتبط باشد.
