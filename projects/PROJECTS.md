@@ -40,6 +40,8 @@
 | Python Mastery | [python-mastery](https://github.com/mydsoftware/python-mastery) | IDEA-0036 | محیط آموزشی تعاملی Python با ۱۱۵۵ تمرین. |
 | Real Estate Academy | [real-estate-academy](https://github.com/mydsoftware/real-estate-academy) | IDEA-0037 | آکادمی آموزش حرفه‌ای مشاور املاک. |
 
+| Agent Divar | [agent-divar](https://github.com/mydsoftware/agent-divar) | IDEA-0038 | نرم‌افزار دسکتاپ مدیریت کمپین‌ها، سرنخ‌ها و پیگیری آگهی‌های دیوار. |
+
 ## مخازن خارج از فهرست پروژه‌های ایده‌محور
 این مخازن در بازبینی فعلی به‌عنوان پروژه مستقل قابل ثبت تشخیص داده نشدند یا اطلاعات کافی برای طبقه‌بندی نداشتند:
 - مخازن فورک/منبع/وابستگی یا ابزارهای عمومی: `openui`، `free-claude-code`، `freebuff-skills`، `docker-ubuntu-free`.
