@@ -23,7 +23,7 @@
 | IDEA-0017 | مدیر و هماهنگ‌کننده خودمختار عامل‌ها | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [AI-Agent-Manager](https://github.com/mydsoftware/AI-Agent-Manager) |
 | IDEA-0018 | عامل خودمختار مهندسی نرم‌افزار GitHub | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [GitHub-Autonomous-Agent](https://github.com/mydsoftware/GitHub-Autonomous-Agent) |
 | IDEA-0019 | سایت‌ساز فارسی مبتنی بر ایجنت | هوش مصنوعی و وب | ثبت‌شده از ریپو | تعیین‌نشده | [AI-Website-Builder (خصوصی)](https://github.com/mydsoftware/AI-Website-Builder) |
-| IDEA-0020 | مبدل هوشمند اسناد و رسانه | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [AI-Document-Converter](https://github.com/mydsoftware/AI-Document-Converter) |
+| IDEA-0020 | مبدل هوشمند اسناد و رسانه با تبدیل وفادار PDF به Word | هوش مصنوعی و پردازش اسناد | در حال توسعه | بالا | [AI-Document-Converter](https://github.com/mydsoftware/AI-Document-Converter) |
 | IDEA-0021 | سامانه مدیریت و پایش دامداری گوسفند | مدیریت دامداری | ثبت‌شده از ریپو | تعیین‌نشده | [SheepMonitor](https://github.com/mydsoftware/SheepMonitor) |
 | IDEA-0022 | سامانه هوشمند بررسی وب‌سایت | SaaS و هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [AI-SiteCheck](https://github.com/mydsoftware/AI-SiteCheck) |
 | IDEA-0023 | پلتفرم تجاری مدیریت عامل‌های هوش مصنوعی | SaaS و هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [ai-agent-manager-platform](https://github.com/mydsoftware/ai-agent-manager-platform) |
