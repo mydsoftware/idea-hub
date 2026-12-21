@@ -21,7 +21,7 @@
 | AI-Agent-Manager | [AI-Agent-Manager](https://github.com/mydsoftware/AI-Agent-Manager) | IDEA-0017 | مدیر و هماهنگ‌کننده عامل‌های خودمختار. |
 | GitHub Autonomous Agent | [GitHub-Autonomous-Agent](https://github.com/mydsoftware/GitHub-Autonomous-Agent) | IDEA-0018 | عامل مهندسی نرم‌افزار روی GitHub Actions. |
 | AI Website Builder | [AI-Website-Builder](https://github.com/mydsoftware/AI-Website-Builder) | IDEA-0019 | ایجنت فارسی برای ساخت دموهای وب RTL. (خصوصی) |
-| AI Document Converter | [AI-Document-Converter](https://github.com/mydsoftware/AI-Document-Converter) | IDEA-0020 | مبدل ماژولار اسناد، تصاویر، صوت و ویدیو. |
+| AI Document Converter | [AI-Document-Converter](https://github.com/mydsoftware/AI-Document-Converter) | IDEA-0020 | مبدل ماژولار اسناد و رسانه؛ توسعه تخصصی تبدیل PDF به Word با حفظ حداکثری صفحه‌آرایی، مختصات متن، تصاویر، جدول‌ها و فرمول‌های قابل ویرایش. |
 | SheepMonitor | [SheepMonitor](https://github.com/mydsoftware/SheepMonitor) | IDEA-0021 | مدیریت دام، وزن‌گیری، سلامت، درمان و جیره. |
 | AI SiteCheck | [AI-SiteCheck](https://github.com/mydsoftware/AI-SiteCheck) | IDEA-0022 | سامانه تحلیل SEO، امنیت، دسترسی‌پذیری و عملکرد سایت. |
 | AI Agent Manager Platform | [ai-agent-manager-platform](https://github.com/mydsoftware/ai-agent-manager-platform) | IDEA-0023 | پلتفرم Open-Core برای مدیریت عامل‌ها، ابزارها، احراز هویت و پرداخت. |
