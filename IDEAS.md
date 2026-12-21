@@ -5,15 +5,49 @@
 | شناسه | عنوان | دسته | وضعیت | اولویت | ریپوی مرتبط |
 |---|---|---|---|---|---|
 | IDEA-0001 | مرورگر اختصاصی با امکانات مدیریتی | نرم‌افزار | در حال توسعه | بالا | [karsabt-browser](https://github.com/mydsoftware/karsabt-browser) |
-| IDEA-0002 | سیستم هوشمند ارسال پیام در دیوار با پروفایل‌های مستقل | اتوماسیون | در حال طراحی | بالا | [divar-browser](https://github.com/mydsoftware/divar-browser) |
+| IDEA-0002 | ارسال پیام دیوار با پروفایل‌های مستقل | اتوماسیون | در حال طراحی | بالا | [divar-browser](https://github.com/mydsoftware/divar-browser) |
 | IDEA-0003 | استودیو تولید کتاب صوتی فارسی با راوی و شخصیت‌ها | هوش مصنوعی | در حال توسعه | بالا | [PersianTTS-Audiobook-Studio](https://github.com/mydsoftware/PersianTTS-Audiobook-Studio) |
 | IDEA-0004 | ایجنت کدنویسی محلی و چندسکویی | هوش مصنوعی | در حال توسعه | بالا | [opencode](https://github.com/mydsoftware/opencode) |
-| IDEA-0005 | CRM املاک با رویکرد آفلاین‌اول | نرم‌افزار | در حال توسعه | بالا | [crm-real-state](https://github.com/mydsoftware/crm-real-state) |
-| IDEA-0006 | سامانه جمع‌آوری و پایش آگهی‌های املاک دیوار | اتوماسیون | در حال توسعه | متوسط | [amlak-divar](https://github.com/mydsoftware/amlak-divar) |
-| IDEA-0007 | وب‌سایت و خدمات ثبت با برند کارثبت | کسب‌وکار | در حال توسعه | متوسط | [karsabt](https://github.com/mydsoftware/karsabt) |
-| IDEA-0008 | ساخت و اجرای ایجنت کدنویسی آفلاین روی اندروید | هوش مصنوعی | در حال بررسی و آزمایش | بالا | [opencode](https://github.com/mydsoftware/opencode) |
-| IDEA-0009 | توسعه ابزارهای تخصصی الکترونیک و ساخت | سخت‌افزار | ایده اولیه | متوسط | هنوز ایجاد نشده |
-| IDEA-0010 | توسعه ابزارها و گردش‌کارهای پرینت سه‌بعدی و لیزر | ساخت دیجیتال | ایده اولیه | متوسط | هنوز ایجاد نشده |
+| IDEA-0005 | CRM املاک آفلاین‌اول | نرم‌افزار | در حال توسعه | بالا | [crm-real-state](https://github.com/mydsoftware/crm-real-state) |
+| IDEA-0006 | جمع‌آوری و پایش آگهی‌های املاک دیوار | اتوماسیون | در حال توسعه | متوسط | [amlak-divar](https://github.com/mydsoftware/amlak-divar) |
+| IDEA-0007 | وب‌سایت و خدمات ثبت کارثبت | کسب‌وکار | در حال توسعه | متوسط | [karsabt](https://github.com/mydsoftware/karsabt) |
+| IDEA-0008 | ایجنت کدنویسی آفلاین اندروید | هوش مصنوعی | در حال بررسی | بالا | [opencode](https://github.com/mydsoftware/opencode) |
+| IDEA-0009 | آزمایشگاه شبیه‌سازی و اعتبارسنجی الکترونیک | سخت‌افزار | MVP در حال توسعه | متوسط | [ElectroLab-AI](https://github.com/mydsoftware/ElectroLab-AI) |
+| IDEA-0010 | ابزارها و گردش‌کارهای پرینت سه‌بعدی و لیزر | ساخت دیجیتال | ایده اولیه | متوسط | هنوز ایجاد نشده |
+| IDEA-0011 | ابزار و استاندارد ساخت پرامپت | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [prompt-decorators](https://github.com/mydsoftware/prompt-decorators) |
+| IDEA-0012 | دستیار تحلیل و پایش بازار رمزارز | مالی و داده | ثبت‌شده از ریپو | تعیین‌نشده | [AI-Crypto-Trader](https://github.com/mydsoftware/AI-Crypto-Trader) |
+| IDEA-0013 | بهینه‌سازی هوشمند برش ورق و MDF | نرم‌افزار صنعتی | ثبت‌شده از ریپو | تعیین‌نشده | [PhonixCutAI (خصوصی)](https://github.com/mydsoftware/PhonixCutAI) |
+| IDEA-0014 | نمایشگر دوربین مداربسته اندروید | اندروید و IoT | ثبت‌شده از ریپو | تعیین‌نشده | [MobileCameraAI](https://github.com/mydsoftware/MobileCameraAI) |
+| IDEA-0015 | وب‌سایت شرکتی تجهیزات ماهواره | وب و کسب‌وکار | ثبت‌شده از ریپو | تعیین‌نشده | [satellite-corporate-website (خصوصی)](https://github.com/mydsoftware/satellite-corporate-website) |
+| IDEA-0016 | فروشگاه اینترنتی لونارا بیوتی | تجارت الکترونیک | ثبت‌شده از ریپو | تعیین‌نشده | [arayeshi-website (خصوصی)](https://github.com/mydsoftware/arayeshi-website) |
+| IDEA-0017 | مدیر و هماهنگ‌کننده خودمختار عامل‌ها | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [AI-Agent-Manager](https://github.com/mydsoftware/AI-Agent-Manager) |
+| IDEA-0018 | عامل خودمختار مهندسی نرم‌افزار GitHub | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [GitHub-Autonomous-Agent](https://github.com/mydsoftware/GitHub-Autonomous-Agent) |
+| IDEA-0019 | سایت‌ساز فارسی مبتنی بر ایجنت | هوش مصنوعی و وب | ثبت‌شده از ریپو | تعیین‌نشده | [AI-Website-Builder (خصوصی)](https://github.com/mydsoftware/AI-Website-Builder) |
+| IDEA-0020 | مبدل هوشمند اسناد و رسانه | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [AI-Document-Converter](https://github.com/mydsoftware/AI-Document-Converter) |
+| IDEA-0021 | سامانه مدیریت و پایش دامداری گوسفند | مدیریت دامداری | ثبت‌شده از ریپو | تعیین‌نشده | [SheepMonitor](https://github.com/mydsoftware/SheepMonitor) |
+| IDEA-0022 | سامانه هوشمند بررسی وب‌سایت | SaaS و هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [AI-SiteCheck](https://github.com/mydsoftware/AI-SiteCheck) |
+| IDEA-0023 | پلتفرم تجاری مدیریت عامل‌های هوش مصنوعی | SaaS و هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [ai-agent-manager-platform](https://github.com/mydsoftware/ai-agent-manager-platform) |
+| IDEA-0024 | معماری نیروی کار چندعاملی Orkas | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [ai-agent-manager-platform-orkas](https://github.com/mydsoftware/ai-agent-manager-platform-orkas) |
+| IDEA-0025 | اتصال OpenCode Mobile به Codespaces | ابزار توسعه | ثبت‌شده از ریپو | تعیین‌نشده | [opencode-mobile-github](https://github.com/mydsoftware/opencode-mobile-github) |
+| IDEA-0026 | قالب وردپرس و ووکامرس Aether | وب | ثبت‌شده از ریپو | تعیین‌نشده | [aether-wordpress-theme](https://github.com/mydsoftware/aether-wordpress-theme) |
+| IDEA-0027 | داشبورد قیمت طلا و ارز با تحلیل هوشمند | مالی و داده | ثبت‌شده از ریپو | تعیین‌نشده | [gold-market-ai](https://github.com/mydsoftware/gold-market-ai) |
+| IDEA-0028 | تقویم شمسی آفلاین Galaxy Watch | پوشیدنی | ثبت‌شده از ریپو | تعیین‌نشده | [PersianCalendarWatch](https://github.com/mydsoftware/PersianCalendarWatch) |
+| IDEA-0029 | رادار فرصت‌های تجاری متن‌باز | تحلیل کسب‌وکار | ثبت‌شده از ریپو | تعیین‌نشده | [open-source-opportunity-radar](https://github.com/mydsoftware/open-source-opportunity-radar) |
+| IDEA-0030 | خزانه هوشمند تجاری‌سازی متن‌باز MYD | تحلیل کسب‌وکار | ثبت‌شده از ریپو | تعیین‌نشده | [myd-open-source-vault](https://github.com/mydsoftware/myd-open-source-vault) |
+| IDEA-0031 | موتور اجرای فرمان MYD Shell | ابزار توسعه | ثبت‌شده از ریپو | تعیین‌نشده | [myd-shell](https://github.com/mydsoftware/myd-shell) |
+| IDEA-0032 | دستیار صوتی هوشمند فارسی | هوش مصنوعی و اندروید | ثبت‌شده از ریپو | تعیین‌نشده | [persian-voice-assistant](https://github.com/mydsoftware/persian-voice-assistant) |
+| IDEA-0033 | بازی‌های آموزشی فارسی کودکان | آموزش و بازی | ثبت‌شده از ریپو | تعیین‌نشده | [kids-number-dice (خصوصی)](https://github.com/mydsoftware/kids-number-dice) |
+| IDEA-0034 | استودیوی اجرای مدل‌های هوش مصنوعی محلی | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [LocalAI-Studio](https://github.com/mydsoftware/LocalAI-Studio) |
+| IDEA-0035 | استودیوی داستان و کمیک کودک | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [OpenStory-Children](https://github.com/mydsoftware/OpenStory-Children) |
+| IDEA-0036 | آموزش تعاملی Python با ۱۱۵۵ تمرین | آموزش برنامه‌نویسی | ثبت‌شده از ریپو | تعیین‌نشده | [python-mastery](https://github.com/mydsoftware/python-mastery) |
+| IDEA-0037 | آکادمی آموزش حرفه‌ای مشاور املاک | آموزش املاک | ثبت‌شده از ریپو | تعیین‌نشده | [real-estate-academy](https://github.com/mydsoftware/real-estate-academy) |
+| IDEA-0038 | آزمایشگاه شبیه‌سازی الکترونیک | سخت‌افزار | MVP در حال توسعه | متوسط | [ElectroLab-AI](https://github.com/mydsoftware/ElectroLab-AI) |
+
+## توضیحات طبقه‌بندی
+- ۳۸ شناسه در نمایه وجود دارد؛ IDEA-0009 و IDEA-0038 به یک مخزن الکترونیک متصل شده‌اند و دو ایده جداگانه محسوب نمی‌شوند، بنابراین در بازبینی بعدی باید ادغام یا تفکیک مفهومی آن‌ها تعیین تکلیف شود.
+- وضعیت «ثبت‌شده از ریپو» یعنی README بررسی و پرونده ایجاد شده است؛ این برچسب به‌معنی تست یا تأیید مستقل قابلیت‌ها نیست.
+- مخازن خصوصی فقط از طریق نام و لینک در این فهرست معرفی شده‌اند؛ محتوای آن‌ها در این ریپوی عمومی کپی نشده است.
+- اولویت ایده‌های جدید تا زمان تصمیم‌گیری مالک «تعیین‌نشده» است.
 
 ## نکته
-این فهرست، نسخه اولیه بر اساس پروژه‌ها و ایده‌های شناخته‌شده در سوابق فعلی است؛ با مطرح‌شدن ایده‌های جدید یا بازیابی موارد قدیمی‌تر، تکمیل و اصلاح می‌شود.
+فهرست بر اساس مخازن قابل مشاهده در حساب GitHub در زمان بازبینی تهیه شده و با ایجاد پروژه‌های جدید باید به‌روزرسانی شود.
