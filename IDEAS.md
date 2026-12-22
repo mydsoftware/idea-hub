@@ -49,6 +49,9 @@
 | IDEA-0041 | وب‌اپ آموزشی الفبا و اعداد کودکان همراه صوت | آموزش کودک | ثبت‌شده از ریپو؛ شرح موقت | تعیین‌نشده | [kids-alphabet-numbers-audio](https://github.com/mydsoftware/kids-alphabet-numbers-audio) |
 | IDEA-0042 | محاسبه‌گر قیمت کابینت‌سازی | ابزار کسب‌وکار | ثبت‌شده از ریپو | تعیین‌نشده | [cabinet](https://github.com/mydsoftware/cabinet) |
 
+
+| IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](https://github.com/mydsoftware/idea-hub/blob/main/reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
+
 ## توضیحات طبقه‌بندی
 - ۴۲ ایده مستقل در نمایه وجود دارد؛ IDEA-0009 به مخزن ElectroLab-AI متصل شده است.
 - وضعیت «ثبت‌شده از ریپو» یعنی README بررسی و پرونده ایجاد شده است؛ این برچسب به‌معنی تست یا تأیید مستقل قابلیت‌ها نیست.
@@ -57,5 +60,3 @@
 
 ## نکته
 فهرست بر اساس مخازن قابل مشاهده در حساب GitHub در زمان بازبینی تهیه شده و با ایجاد پروژه‌های جدید باید به‌روزرسانی شود.
-
-| IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](https://github.com/mydsoftware/idea-hub/blob/main/reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
