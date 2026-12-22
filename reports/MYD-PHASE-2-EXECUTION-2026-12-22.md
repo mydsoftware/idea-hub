@@ -52,7 +52,7 @@ Workflow کامل مبنا: https://github.com/mydsoftware/myd-core/actions/runs
 
 - production hardening شامل rate limiting، credential rotation، secret manager، backup/restore و audit tamper-evidence.
 - رفع race در bootstrap یک‌باره: endpoint فعلی check-then-act دارد و برای چند worker قفل/serialization دیتابیسی ندارد؛ همچنین ایجاد tenant/principal پیش از صدور session commit می‌شود و در صورت شکست صدور token می‌تواند وضعیت نیمه‌کاره باقی بگذارد. پیگیری: [MYD Core Issue #2](https://github.com/mydsoftware/myd-core/issues/2).
-- افزودن audit event برای عملیات حساس identity؛ در ممیزی کد، تغییر وضعیت principal و صدور session جدید audit ثبت نمی‌کنند.
+- افزودن audit event برای عملیات حساس identity؛ در ممیزی کد، تغییر وضعیت principal، صدور session جدید و bootstrap audit ثبت نمی‌کنند. پیگیری: [MYD Core Issue #3](https://github.com/mydsoftware/myd-core/issues/3).
 - تکمیل idempotency برای مسیرهای حساس باقی‌مانده و آزمون concurrency چند worker.
 - تکمیل پوشش تست‌های PostgreSQL برای مسیرهای CRUD و آزمون concurrency چند worker؛ در حال حاضر مجموعه API پایه روی هر دو SQLite و PostgreSQL اجرا می‌شود.
 - بازبینی نهایی API، مستندات و threat model.
