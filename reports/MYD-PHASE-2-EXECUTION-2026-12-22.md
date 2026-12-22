@@ -2,38 +2,59 @@
 
 ## نتیجه کلی
 
-**وضعیت: مسدود (Blocked)، نه تکمیل‌شده.**
+**وضعیت: در حال اجرا (In Progress)، پذیرش نهایی هنوز انجام نشده است.**
 
-فاز دو برای ساخت MYD Core و Registry آغاز شد. ممیزی وضعیت مخازن و ثبت دامنه اجرایی انجام شد، اما پیاده‌سازی کد به‌دلیل نبود مخزن مستقل و نبود عملیات ایجاد repository در اتصال GitHub این نشست آغاز نشد. برای حفظ مرز معماری، کد در Idea Hub یا مخزن محصولی دیگر قرار داده نشد.
+مانع اولیه ایجاد مخزن مستقل برطرف شد. مخزن `mydsoftware/myd-core` ایجاد شده و پیاده‌سازی واقعی در شاخه `main` انجام شده است. هیچ کد Core در Idea Hub یا مخازن محصولات قرار نگرفته است.
 
-## کارهای انجام‌شده
+## مخزن پیاده‌سازی
 
-1. نقشه راه، معماری هدف v1، قراردادهای canonical v1 و پرونده IDEA-0043 دوباره از GitHub خوانده شدند.
-2. فهرست مخازن قابل دسترس حساب بررسی شد؛ مخزن اختصاصی MYD Core پیدا نشد.
-3. نقش مخازن موجود بررسی شد؛ AI-Agent-Manager، myd-shell و OpenCode جایگزین Core نیستند.
-4. شاخه مستنداتی `phase-2/myd-core-bootstrap` در Idea Hub ایجاد شد.
-5. مشخصات اجرایی شامل معماری Modular Monolith، ساختار پیشنهادی، پنج ماژول دامنه، API baseline، tenant isolation، امنیت، ترتیب پیاده‌سازی و معیارهای پذیرش ثبت شد.
-6. issue پیگیری ایجاد مخزن مستقل ثبت شد: [#1](https://github.com/mydsoftware/idea-hub/issues/1).
+- Repository: https://github.com/mydsoftware/myd-core
+- Default branch: `main`
+- وضعیت Visibility در زمان آخرین بررسی: Public؛ درحالی‌که مشخصات اولیه Private بوده است. تغییر آن از ابزار GitHub این نشست ممکن نبود؛ باید از Repository Settings به Private تغییر داده شود.
+- هیچ secret یا credential واقعی در مخزن ثبت نشده است.
+
+## کارهای اجرایی انجام‌شده
+
+1. Bootstrap پروژه Python 3.12+ با FastAPI، Pydantic Settings، SQLAlchemy، Alembic، pytest، Ruff و Mypy.
+2. ساختار Modular Monolith و API نسخه‌دار زیر `/api/v1`.
+3. Identity Core شامل Tenant، Principal، Role، PrincipalRole، Session، bootstrap یک‌باره، bearer token hash، role-gated principal administration و revoke session.
+4. Project Registry با tenant isolation، soft-delete flag و cursor pagination.
+5. Configuration Manager با tenant/project scope، secret_ref و optimistic concurrency اتمیک.
+6. Module Registry با manifest hash و بدون اجرای کد ماژول؛ cursor pagination.
+7. Shared Storage با tenant namespace، content hash، محدودیت حجم، hash verification و soft delete.
+8. Error envelope برای HTTP و validation errors.
+9. Idempotency store و replay برای ایجاد Project.
+10. SQLite local، PostgreSQL driver option و Alembic migration اولیه.
+11. CI شامل Ruff، Mypy، migration smoke test و Pytest.
+12. مستندات معماری، API و threat model اولیه.
+
+## آخرین اجرای کامل CI تأییدشده
+
+- Ruff: موفق
+- Mypy: موفق؛ 25 فایل بررسی شد
+- Alembic clean migration: موفق
+- Pytest: 13 passed
+- Coverage: 82%
+
+این نتیجه مربوط به اجرای کامل ثبت‌شده روی commit `d11997a3f983d9125a3903a48376cb4b1763822a` است. پس از آن تغییرات idempotency و اصلاح پاسخ Project نیز ثبت شده‌اند؛ اجرای CI commit نهایی باید جداگانه سبز شود تا baseline نهایی تأیید گردد.
+
+## موارد باقی‌مانده برای پذیرش کامل
+
+- تکمیل idempotency برای تمام mutationهای قابل retry؛ فعلاً ایجاد Project پوشش داده شده است.
+- پشتیبانی system-scope configuration و precedence کامل system > tenant > project.
+- تکمیل audit trail و policyهای دقیق‌تر برای Principal/Session.
+- تست PostgreSQL واقعی و ماتریس جامع cross-tenant.
+- تکمیل hardening و مستندات production deployment.
+- بررسی نهایی migration و اجرای CI روی آخرین commit.
+- انتشار و اعتبارسنجی release `0.1.0` پس از تکمیل معیارهای پذیرش.
 
 ## خروجی‌ها
 
 - [مشخصات اجرایی MYD Core فاز دو](../architecture/MYD-CORE-IMPLEMENTATION-PLAN-V1.md)
-- [Issue ایجاد مخزن مستقل](https://github.com/mydsoftware/idea-hub/issues/1)
-- شاخه: `phase-2/myd-core-bootstrap`
-
-## مواردی که انجام نشده‌اند
-
-- ایجاد مخزن اختصاصی `myd-core`
-- تولید سورس اجرایی و migrationها
-- اجرای unit/integration/security tests
-- اجرای CI و انتشار نسخه 0.1.0
-
-این موارد عمداً انجام‌نشده باقی مانده‌اند؛ زیرا مخزن پیاده‌سازی مستقل در دسترس نیست و قرار دادن Core در مخزن مستندات یا یکی از محصولات، تصمیم معماری مصوب را نقض می‌کند.
-
-## شرط بازگشایی اجرا
-
-پس از ایجاد مخزن مستقل `mydsoftware/myd-core`، همین مشخصات به‌عنوان baseline پیاده‌سازی استفاده شود. سپس ترتیب اجرای بخش 7 و معیارهای پذیرش بخش 8 سند پیاده‌سازی شوند.
+- [مخزن MYD Core](https://github.com/mydsoftware/myd-core)
+- [Issue پیگیری فاز دو](https://github.com/mydsoftware/idea-hub/issues/1)
+- [PR مستندات اولیه](https://github.com/mydsoftware/idea-hub/pull/2)
 
 ## حفاظت از دارایی‌های موجود
 
-هیچ تغییری در سورس، branch، release یا database مخازن AI-Agent-Manager، myd-shell، OpenCode، Orkas یا سایر محصولات انجام نشد.
+هیچ تغییری در سورس، branch، release یا database مخازن AI-Agent-Manager، myd-shell، OpenCode، Orkas یا سایر محصولات انجام نشد. Runtime execution، Agent orchestration، Model Gateway و Node Agent همچنان خارج از دامنه فاز دو هستند.
