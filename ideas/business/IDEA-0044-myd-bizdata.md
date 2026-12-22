@@ -4,7 +4,7 @@
 - **شناسه:** IDEA-0044
 - **تاریخ ثبت:** 2026-12-22
 - **دسته‌بندی:** کسب‌وکار، داده و نرم‌افزار SaaS
-- **وضعیت:** فاز یک و CI آن موفق؛ کدنویسی فاز دو انجام و تست‌های SDK اضافه شده‌اند؛ تأیید CI فاز دو و migration PostgreSQL باقی است
+- **وضعیت:** فاز یک و فاز دو پیاده‌سازی شدند؛ CI فاز دو روی Python 3.11/3.12/3.13 موفق؛ اجرای migration PostgreSQL باقی است
 - **اولویت:** بالا
 - **ریپوی مرتبط:** [myd-bizdata](https://github.com/mydsoftware/myd-bizdata)
 - **ریپوهای وابسته:** [idea-hub](https://github.com/mydsoftware/idea-hub)
@@ -85,7 +85,7 @@
 ## مراحل توسعه
 - [x] فاز صفر — ممیزی مستندات سورس‌ها، مجوز کد، وابستگی‌های اصلی و تصمیم معماری؛ اجرای runtime به‌عنوان دروازه پیش از Adapter زنده باقی است
 - [x] فاز یک — پیاده‌سازی Business Data Core؛ CI روی Python 3.11/3.12/3.13 موفق؛ migration PostgreSQL واقعی هنوز اجرا نشده است
-- [x] فاز دو — پیاده‌سازی Extractor SDK و قرارداد Adapter؛ تست‌های async اضافه شده، تأیید نهایی CI باز است
+- [x] فاز دو — پیاده‌سازی Extractor SDK و قرارداد Adapter؛ ۲۸ تست و compileall روی Python 3.11/3.12/3.13 موفق
 - [ ] فاز سه — پیاده‌سازی Adapterهای اولیه و تست کیفیت داده
 - [ ] فاز چهار — پنل، جست‌وجو، نقشه و خروجی
 - [ ] فاز پنج — زمان‌بندی، پایش، تاریخچه و به‌روزرسانی
@@ -99,7 +99,7 @@
 |---|---|---|---|---|---|
 | 2026-12-22 | ثبت ایده و طراحی اولیه محصول | معماری مستقل برای هر بازار با هسته مشترک تصویب شد | بررسی اولیه مخازن؛ ممیزی اجرایی در فاز صفر | [گفتگوی طراحی](https://github.com/mydsoftware/idea-hub) | ایجاد مخزن مستقل |\n| 2026-12-22 | ایجاد مخزن مستقل | مخزن عمومی mydsoftware/myd-bizdata با شاخه پیش‌فرض main ایجاد شد؛ در زمان بررسی خالی بود | وجود مخزن، مالکیت، سطح دسترسی و شاخه پیش‌فرض از GitHub تأیید شد | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) | اجرای فاز صفر |
 | 2026-12-22 | فاز یک — Business Data Core | مدل کسب‌وکار، provenance، رجیستری منابع، نرمال‌سازی، اعتبارسنجی، fingerprint تکراری، migration، تست واحد و CI اضافه شد | CI روی Python 3.11/3.12/3.13 موفق؛ migration PostgreSQL واقعی باز است | [گزارش فاز یک](https://github.com/mydsoftware/myd-bizdata/blob/main/docs/PHASE-1-CORE.md) | فاز دو |
-| 2026-12-22 | فاز دو — Extractor SDK | قرارداد Adapter async، context، report، runner، rate limiter، retry policy، خطاهای استاندارد، نمونه و تست‌ها اضافه شد | تست‌های SDK اضافه شده‌اند؛ اجرای CI نهایی برای commitهای فاز دو از GitHub قابل مشاهده/تأیید نشد | [گزارش فاز دو](https://github.com/mydsoftware/myd-bizdata/blob/main/docs/PHASE-2-EXTRACTOR-SDK.md) | تأیید CI و سپس فاز سه |
+| 2026-12-22 | فاز دو — Extractor SDK | قرارداد Adapter async، context، report، runner، rate limiter، retry policy، خطاهای استاندارد، نمونه و تست‌ها اضافه شد | GitHub Actions Run #39: ۲۸ تست و compileall روی Python 3.11، 3.12 و 3.13 موفق | [گزارش فاز دو](https://github.com/mydsoftware/myd-bizdata/blob/main/docs/PHASE-2-EXTRACTOR-SDK.md) | فاز سه — Adapterهای اولیه |
 
 ## تصمیم‌ها و تاریخچه
 | تاریخ | تصمیم یا تغییر | دلیل |
