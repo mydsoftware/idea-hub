@@ -30,7 +30,7 @@
 - [x] فاز صفر: فهرست‌برداری ۵۱ مخزن قابل مشاهده و ممیزی اولیه مستندات منتخب
 - [x] ثبت پرونده IDEA-0043 و گزارش ممیزی
 - [x] فاز یک: ممیزی عمیق پنج مخزن محوری، تعیین مرز ماژول‌ها، قراردادهای canonical و معماری هدف
-- [~] فاز دو: MYD Core و Registry — baseline پنج ماژول، RBAC، config precedence، audit، idempotency، SQLite/PostgreSQL migration و Docker آماده؛ 19 تست و CI سبز، production hardening و release 0.1.0 باقی است (Issue #1)
+- [~] فاز دو: MYD Core و Registry — baseline پنج ماژول، RBAC، config precedence، audit، idempotency، SQLite/PostgreSQL و Docker آماده؛ 19 تست API روی هر دو DB و CI سبز، production hardening و release 0.1.0 باقی است (Issue #1)
 - [ ] فاز سه: سخت‌سازی MYD Shell و قرارداد Process Runtime
 - [ ] فاز چهار: اتصال Agent Runtime و Model Gateway
 - [ ] فاز پنج: Windows Node، Android Node، Web Dashboard و Server Node
@@ -47,7 +47,7 @@
 - مشخصات اجرایی: [MYD Core Implementation Plan v1](../architecture/MYD-CORE-IMPLEMENTATION-PLAN-V1.md)
 - گزارش اجرا: [Phase 2 Execution Report](../reports/MYD-PHASE-2-EXECUTION-2026-12-22.md)
 - وضعیت: Implementation baseline complete; release acceptance in progress.
-- آخرین CI: Ruff/Mypy موفق، SQLite و PostgreSQL 16 migrations موفق، Docker build موفق، 19 تست موفق و coverage برابر 86%.
-- موارد باقیمانده: production hardening، تست PostgreSQL CRUD/cross-tenant کامل و انتشار GitHub Release/Tag نسخه 0.1.0.
+- آخرین CI: Ruff/Mypy موفق، SQLite و PostgreSQL 16 migrations موفق، Docker build موفق، 19 تست API روی SQLite و 19 تست API روی PostgreSQL، coverage برابر 86%.
+- موارد باقیمانده: production hardening، concurrency چند worker و انتشار GitHub Release/Tag نسخه 0.1.0.
 - نکته: Visibility مخزن در آخرین بررسی Public است؛ تنظیم هدف Private بوده و نیاز به اصلاح در GitHub Settings دارد.
 - پیگیری: [Issue #1](https://github.com/mydsoftware/idea-hub/issues/1)
