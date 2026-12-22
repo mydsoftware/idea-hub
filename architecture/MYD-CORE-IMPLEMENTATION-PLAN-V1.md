@@ -1,7 +1,7 @@
 # مشخصات اجرایی MYD Core و Registry — فاز دو، نسخه ۱
 
 تاریخ: 2026-12-22  
-وضعیت: مشخصات پایه ثبت‌شده؛ پیاده‌سازی مسدود تا ایجاد مخزن مستقل  
+وضعیت: پیاده‌سازی baseline تکمیل‌شده؛ پذیرش انتشار و hardening در جریان  
 مرجع: IDEA-0043، معماری هدف v1 و قراردادهای canonical v1
 
 ## 1. هدف و مرز فاز
@@ -227,6 +227,7 @@ myd-core/
 - آخرین CI کامل: Ruff موفق، Mypy موفق در 29 فایل، SQLite migration موفق، PostgreSQL 16 migration موفق، Docker image build موفق، 19 تست API روی SQLite و 19 تست API روی PostgreSQL موفق؛ coverage برابر 86%.
 - Workflow: https://github.com/mydsoftware/myd-core/actions/runs/51022240133
 - وضعیت: **Implementation baseline complete; release acceptance in progress**.
-- موارد باقی‌مانده: production hardening، بررسی concurrency چند worker، تکمیل idempotency مسیرهای حساس و انتشار GitHub Release/Tag نسخه 0.1.0.
-- Visibility مخزن در آخرین بررسی Public است، درحالی‌که تنظیم موردنظر Private بوده؛ تغییر آن باید در GitHub Repository Settings انجام شود.
+- موارد باقی‌مانده: production hardening، اصلاح race در one-time bootstrap (Issue #2)، تکمیل audit coverage و idempotency مسیرهای حساس، اجرای CI سخت‌گیرانه read-only در PR #1 و انتشار GitHub Release/Tag نسخه 0.1.0.
+- ممیزی کد نشان داد bootstrap check-then-act بدون serialization دیتابیسی دارد و commit ایجاد tenant/principal از صدور session جداست؛ همچنین تغییر وضعیت principal و صدور session جدید در حال حاضر audit event تولید نمی‌کنند.
+- Visibility مخزن به تصمیم صریح مالک **Public باقی می‌ماند** و مجوز آن **Proprietary** است؛ Public بودن به معنی اعطای حق استفاده مجدد، کپی، تغییر یا توزیع نیست.
 - هیچ سورس محصولی تغییر نکرده است.
