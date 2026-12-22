@@ -4,9 +4,9 @@
 - **شناسه:** IDEA-0044
 - **تاریخ ثبت:** 2026-12-22
 - **دسته‌بندی:** کسب‌وکار، داده و نرم‌افزار SaaS
-- **وضعیت:** آماده برنامه‌ریزی
+- **وضعیت:** مخزن مستقل ایجاد شد؛ فاز صفر در حال اجرا
 - **اولویت:** بالا
-- **ریپوی مرتبط:** هنوز ایجاد نشده؛ نیازمند مخزن مستقل
+- **ریپوی مرتبط:** [myd-bizdata](https://github.com/mydsoftware/myd-bizdata)
 - **ریپوهای وابسته:** [idea-hub](https://github.com/mydsoftware/idea-hub)
 - **نام محصول:** MYD BizData
 
@@ -76,11 +76,11 @@
 
 ## پروژه‌های متن‌باز مرجع برای ممیزی
 - [scrapy/scrapy](https://github.com/scrapy/scrapy) — موتور استخراج Python؛ BSD-3-Clause.
-- [makinacorpus/osm-poi](https://github.com/makinacorpus/osm-poi) — نمونه استخراج POI؛ بررسی مجوز کد و ODbL داده.
-- [Sirkunle001/directory-scraper](https://github.com/Sirkunle001/directory-scraper) — الگوی Recipe-driven برای دایرکتوری‌ها؛ MIT طبق بررسی اولیه.
+- [YusufBeratZengin/osm-poi](https://github.com/YusufBeratZengin/osm-poi) — نمونه استخراج POI؛ بررسی مجوز کد و ODbL داده.
+- [Sirkunle001/directory-scraper](https://github.com/Sirkunle001/directory-scraper) — الگوی Recipe-driven برای دایرکتوری‌ها؛ مجوز باید در فاز صفر از فایل LICENSE تأیید شود.
 - [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) — مطالعه معماری Worker/API؛ استفاده از منبع منوط به بررسی شرایط سرویس.
 - [ginona/leadpuppet](https://github.com/ginona/leadpuppet) — الگوی جداسازی کشف و غنی‌سازی؛ وابستگی AI در نسخه مرجع باید حذف شود.
-- [apify/crawlee](https://github.com/apify/crawlee) — گزینه جایگزین TypeScript/Browser؛ Apache-2.0.
+- [apify/crawlee](https://github.com/apify/crawlee) — گزینه جایگزین TypeScript/Browser؛ مجوز باید در فاز صفر از فایل LICENSE تأیید شود.
 
 ## مراحل توسعه
 - [ ] فاز صفر — ممیزی عمیق سورس، مجوزها، وابستگی‌ها و اجرای نمونه‌های متن‌باز
@@ -96,7 +96,7 @@
 
 | تاریخ | مرحله/کار | نتیجه | تست/اعتبارسنجی | Commit یا لینک | مرحله بعد |
 |---|---|---|---|---|---|
-| 2026-12-22 | ثبت ایده و طراحی اولیه محصول | معماری مستقل برای هر بازار با هسته مشترک تصویب شد؛ پروژه هنوز پیاده‌سازی نشده است | بررسی اولیه مخازن و مستندات؛ تست اجرایی سورس‌ها انجام نشده | [گفتگوی طراحی](https://github.com/mydsoftware/idea-hub) | ایجاد مخزن مستقل و اجرای فاز صفر پس از ایجاد آن |
+| 2026-12-22 | ثبت ایده و طراحی اولیه محصول | معماری مستقل برای هر بازار با هسته مشترک تصویب شد | بررسی اولیه مخازن؛ ممیزی اجرایی در فاز صفر | [گفتگوی طراحی](https://github.com/mydsoftware/idea-hub) | ایجاد مخزن مستقل |\n| 2026-12-22 | ایجاد مخزن مستقل | مخزن عمومی mydsoftware/myd-bizdata با شاخه پیش‌فرض main ایجاد شد؛ در زمان بررسی خالی بود | وجود مخزن، مالکیت، سطح دسترسی و شاخه پیش‌فرض از GitHub تأیید شد | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) | اجرای فاز صفر |
 
 ## تصمیم‌ها و تاریخچه
 | تاریخ | تصمیم یا تغییر | دلیل |
@@ -107,5 +107,5 @@
 
 ## یادداشت‌های تکمیلی
 - این محصول با پروژه‌های استخراج آگهی دیوار متفاوت است؛ Divar Browser و Amlak Divar منابع/محصولات مستقل باقی می‌مانند.
-- تا پیش از ایجاد مخزن اختصاصی، هیچ کدنویسی یا تغییر در پروژه‌های دیگر انجام نشود.
+- هیچ کد یا داده‌ای از پروژه‌های دیگر بدون تصمیم مستقل وارد این مخزن نمی‌شود.
 - مجوز نهایی محصول باید پس از ممیزی مجوز تمام وابستگی‌ها و تصمیم درباره مدل تجاری انتخاب شود.
