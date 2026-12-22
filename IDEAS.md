@@ -7,7 +7,7 @@
 | IDEA-0001 | مرورگر اختصاصی با امکانات مدیریتی | نرم‌افزار | در حال توسعه | بالا | [karsabt-browser](https://github.com/mydsoftware/karsabt-browser) |
 | IDEA-0002 | ارسال پیام دیوار با پروفایل‌های مستقل | اتوماسیون | در حال طراحی | بالا | [divar-browser](https://github.com/mydsoftware/divar-browser) |
 | IDEA-0003 | استودیو تولید کتاب صوتی فارسی با راوی و شخصیت‌ها | هوش مصنوعی | در حال توسعه | بالا | [PersianTTS-Audiobook-Studio](https://github.com/mydsoftware/PersianTTS-Audiobook-Studio) |
-| IDEA-0004 | ایجنت کدنویسی محلی و چندسکویی | هوش مصنوعی | در حال توسعه | بالا | [opencode](https://github.com/mydsoftware/opencode) |
+| IDEA-0004 | MYD AI Agent؛ دستیار عمومی و Coding Agent با موتور مدل داخلی | هوش مصنوعی و دسکتاپ | فاز صفر تکمیل شد؛ فاز ۱ در انتظار شروع | بالا | [opencode](https://github.com/mydsoftware/opencode)؛ [گزارش معماری](reports/MYD-AI-AGENT-ARCHITECTURE-2026-12-22.md) |
 | IDEA-0005 | CRM املاک آفلاین‌اول | نرم‌افزار | در حال توسعه | بالا | [crm-real-state](https://github.com/mydsoftware/crm-real-state) |
 | IDEA-0006 | جمع‌آوری و پایش آگهی‌های املاک دیوار | اتوماسیون | در حال توسعه | متوسط | [amlak-divar](https://github.com/mydsoftware/amlak-divar) |
 | IDEA-0007 | وب‌سایت و خدمات ثبت کارثبت | کسب‌وکار | در حال توسعه | متوسط | [karsabt](https://github.com/mydsoftware/karsabt) |
@@ -37,27 +37,23 @@
 | IDEA-0031 | موتور اجرای فرمان MYD Shell | ابزار توسعه | ثبت‌شده از ریپو | تعیین‌نشده | [myd-shell](https://github.com/mydsoftware/myd-shell) |
 | IDEA-0032 | دستیار صوتی هوشمند فارسی | هوش مصنوعی و اندروید | ثبت‌شده از ریپو | تعیین‌نشده | [persian-voice-assistant](https://github.com/mydsoftware/persian-voice-assistant) |
 | IDEA-0033 | بازی‌های آموزشی فارسی کودکان | آموزش و بازی | ثبت‌شده از ریپو | تعیین‌نشده | [kids-number-dice (خصوصی)](https://github.com/mydsoftware/kids-number-dice) |
-| IDEA-0034 | استودیوی اجرای مدل‌های هوش مصنوعی محلی | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [LocalAI-Studio](https://github.com/mydsoftware/LocalAI-Studio) |
+| IDEA-0034 | استودیوی محلی کشف، نصب و اجرای مدل‌های هوش مصنوعی | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [LocalAI-Studio](https://github.com/mydsoftware/LocalAI-Studio) |
 | IDEA-0035 | استودیوی داستان و کمیک کودک | هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [OpenStory-Children](https://github.com/mydsoftware/OpenStory-Children) |
 | IDEA-0036 | آموزش تعاملی Python با ۱۱۵۵ تمرین | آموزش برنامه‌نویسی | ثبت‌شده از ریپو | تعیین‌نشده | [python-mastery](https://github.com/mydsoftware/python-mastery) |
 | IDEA-0037 | آکادمی آموزش حرفه‌ای مشاور املاک | آموزش املاک | ثبت‌شده از ریپو | تعیین‌نشده | [real-estate-academy](https://github.com/mydsoftware/real-estate-academy) |
-
 | IDEA-0038 | سامانه دسکتاپ مدیریت سرنخ‌ها و کمپین‌های دیوار | اتوماسیون و CRM | در حال توسعه | تعیین‌نشده | [agent-divar](https://github.com/mydsoftware/agent-divar) |
-
 | IDEA-0039 | ابزار استعلام اطلاعات ملک با کد پستی | ابزار کاربردی | ثبت‌شده از ریپو | تعیین‌نشده | [estelamat](https://github.com/mydsoftware/estelamat) |
 | IDEA-0040 | افزونه هوش مصنوعی برای وردپرس | وردپرس و هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [wp-ai-os](https://github.com/mydsoftware/wp-ai-os) |
 | IDEA-0041 | وب‌اپ آموزشی الفبا و اعداد کودکان همراه صوت | آموزش کودک | ثبت‌شده از ریپو؛ شرح موقت | تعیین‌نشده | [kids-alphabet-numbers-audio](https://github.com/mydsoftware/kids-alphabet-numbers-audio) |
 | IDEA-0042 | محاسبه‌گر قیمت کابینت‌سازی | ابزار کسب‌وکار | ثبت‌شده از ریپو | تعیین‌نشده | [cabinet](https://github.com/mydsoftware/cabinet) |
-
-
 | IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](https://github.com/mydsoftware/idea-hub/blob/main/reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
 | IDEA-0044 | بانک اطلاعات هوشمند کسب‌وکارها (MYD BizData) | کسب‌وکار، داده و SaaS | فاز سه: Adapter اولیه OSM پیاده‌سازی شد؛ CI سه نسخه موفق | بالا | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) |
 | IDEA-0045 | آزمایشگاه مهندسی معکوس، ویرایش و بازسازی APK (MYD APK Lab) | ابزار توسعه، اندروید و مهندسی معکوس | ایده ثبت شد؛ فاز صفر اجرا نشده | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0045-myd-apk-lab.md)؛ [myd-apk-lab](https://github.com/mydsoftware/myd-apk-lab) |
 
 ## توضیحات طبقه‌بندی
-- ۴۵ ایده مستقل در نمایه وجود دارد؛ IDEA-0009 به مخزن ElectroLab-AI متصل شده است.
+- ۴۵ ایده مستقل در نمایه وجود دارد.
 - وضعیت «ثبت‌شده از ریپو» یعنی README بررسی و پرونده ایجاد شده است؛ این برچسب به‌معنی تست یا تأیید مستقل قابلیت‌ها نیست.
-- مخازن خصوصی فقط از طریق نام و لینک در این فهرست معرفی شده‌اند؛ محتوای آن‌ها در این ریپوی عمومی کپی نشده است.
+- مخازن خصوصی فقط از طریق نام و لینک در این ریپوی عمومی معرفی شده‌اند؛ محتوای آن‌ها در این ریپوی عمومی کپی نشده است.
 - اولویت ایده‌های جدید تا زمان تصمیم‌گیری مالک «تعیین‌نشده» است.
 
 ## نکته
