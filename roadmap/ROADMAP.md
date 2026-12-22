@@ -30,7 +30,7 @@
 - [x] فاز صفر: فهرست‌برداری ۵۱ مخزن قابل مشاهده و ممیزی اولیه مستندات منتخب
 - [x] ثبت پرونده IDEA-0043 و گزارش ممیزی
 - [x] فاز یک: ممیزی عمیق پنج مخزن محوری، تعیین مرز ماژول‌ها، قراردادهای canonical و معماری هدف
-- [~] فاز دو: MYD Core و Registry — مشخصات اجرایی ثبت شد؛ پیاده‌سازی مسدود تا ایجاد مخزن مستقل (Issue #1)
+- [~] فاز دو: MYD Core و Registry — مخزن مستقل ایجاد و پیاده‌سازی اولیه، migration، تست و CI آغاز/اجرا شد؛ پذیرش نهایی و release 0.1.0 باقی است (Issue #1)
 - [ ] فاز سه: سخت‌سازی MYD Shell و قرارداد Process Runtime
 - [ ] فاز چهار: اتصال Agent Runtime و Model Gateway
 - [ ] فاز پنج: Windows Node، Android Node، Web Dashboard و Server Node
@@ -42,8 +42,11 @@
 
 
 ### وضعیت فاز دو MYD (2026-12-22)
-- شاخه مستندات: `phase-2/myd-core-bootstrap`
+- مخزن مستقل: [mydsoftware/myd-core](https://github.com/mydsoftware/myd-core)
+- شاخه: `main`
 - مشخصات اجرایی: [MYD Core Implementation Plan v1](../architecture/MYD-CORE-IMPLEMENTATION-PLAN-V1.md)
 - گزارش اجرا: [Phase 2 Execution Report](../reports/MYD-PHASE-2-EXECUTION-2026-12-22.md)
-- مانع: نبود مخزن مستقل `myd-core` و نبود امکان ایجاد repository از اتصال GitHub این نشست.
+- وضعیت: In Progress؛ اجرای اولیه پنج ماژول، CI، migration و تست‌های امنیتی پایه انجام شده است.
+- موارد باقیمانده: idempotency کامل، system-scope configuration، audit trail، تست PostgreSQL و release 0.1.0.
+- نکته: Visibility مخزن در آخرین بررسی Public است؛ تنظیم هدف Private بوده و نیاز به اصلاح در GitHub Settings دارد.
 - پیگیری: [Issue #1](https://github.com/mydsoftware/idea-hub/issues/1)
