@@ -4,7 +4,7 @@
 - **شناسه:** IDEA-0044
 - **تاریخ ثبت:** 2026-12-22
 - **دسته‌بندی:** کسب‌وکار، داده و نرم‌افزار SaaS
-- **وضعیت:** فازهای صفر تا چهار پیاده‌سازی شدند؛ پنل، API، جست‌وجو، نقشه، CSV/XLSX و تست PostgreSQL؛ ۵۰ تست روی Python 3.11/3.12/3.13 موفق؛ ingestion پایدار Adapterها و استقرار دیتابیس عملیاتی باقی است
+- **وضعیت:** فازهای صفر تا پنج پیاده‌سازی و در main ادغام شدند؛ ingestion تراکنشی و idempotent، صف و زمان‌بندی PostgreSQL، Worker مستقل، تاریخچه تغییرات، پایش منابع و CLI؛ ۶۰ تست روی Python 3.11/3.12/3.13 با PostgreSQL 16 موفق؛ اتصال دیتابیس عملیاتی و فعال‌سازی منابع واقعی باقی است
 - **اولویت:** بالا
 - **ریپوی مرتبط:** [myd-bizdata](https://github.com/mydsoftware/myd-bizdata)
 - **ریپوهای وابسته:** [idea-hub](https://github.com/mydsoftware/idea-hub)
@@ -88,7 +88,7 @@
 - [x] فاز دو — پیاده‌سازی Extractor SDK و قرارداد Adapter؛ ۲۸ تست و compileall روی Python 3.11/3.12/3.13 موفق
 - [x] فاز سه — Adapter اولیه OpenStreetMap/Overpass با bbox محدود، ODbL، attribution، provenance سطح فیلد، hash رکورد خام، rate limit، سریال‌سازی درخواست در هر نمونه و تست‌های آفلاین؛ Adapterهای منابع صنفی/وب‌سایت رسمی پس از تأیید مجوز منابع مشخص اضافه می‌شوند؛ endpoint عملیاتی هنوز فعال نشده است
 - [x] فاز چهار — پنل فارسی و واکنش‌گرا، FastAPI، جست‌وجو/فیلتر صنف و شهر و منطقه، صفحه‌بندی، نقشه Leaflet با tile provider قابل‌پیکربندی، جزئیات و provenance، خروجی CSV/XLSX و migration indexها؛ هر دو migration و تست repository روی PostgreSQL 16 در CI اجرا شدند؛ ۵۰ تست روی Python 3.11/3.12/3.13 موفق؛ ingestion پایدار Adapterها، auth و اتصال به دیتابیس عملیاتی در مراحل بعد
-- [ ] فاز پنج — زمان‌بندی، پایش، تاریخچه و به‌روزرسانی
+- [x] فاز پنج — ingestion تراکنشی و idempotent، صف پایدار و schedule در PostgreSQL، Worker مستقل با lease/retry و جلوگیری از اجرای هم‌زمان یک منبع، run history، source health، تاریخچه تغییر فیلد و provenance، CLI و API پایش؛ ثبت OSM به‌صورت disabled و endpoint pinning؛ ۶۰ تست و هر سه migration روی PostgreSQL 16 در CI، Python 3.11/3.12/3.13 موفق؛ استقرار دیتابیس عملیاتی، فعال‌سازی endpoint پس از review، سیاست تعارض چندمنبعی و auth endpointهای عملیاتی باقی است
 - [ ] فاز شش — اشتراک، API و MVP درآمدزا
 - [ ] فاز هفت — بازارها و منابع جدید، نسخه سازمانی و توسعه اکوسیستم
 
@@ -102,6 +102,7 @@
 | 2026-12-22 | فاز دو — Extractor SDK | قرارداد Adapter async، context، report، runner، rate limiter، retry policy، خطاهای استاندارد، نمونه و تست‌ها اضافه شد | GitHub Actions Run #39: ۲۸ تست و compileall روی Python 3.11، 3.12 و 3.13 موفق | [گزارش فاز دو](https://github.com/mydsoftware/myd-bizdata/blob/main/docs/PHASE-2-EXTRACTOR-SDK.md) | فاز سه — Adapterهای اولیه |
 | 2026-12-22 | فاز سه — Adapter اولیه OpenStreetMap | Adapter مستقل Overpass با bbox محدود، allowlist، تبدیل POI به Business، provenance و ODbL اضافه شد | ۳۷ تست و compileall روی Python 3.11/3.12/3.13 موفق؛ بدون درخواست زنده؛ endpoint به دلیل نیاز به review سیاست سرویس‌دهنده غیرفعال است | [PR #2](https://github.com/mydsoftware/myd-bizdata/pull/2) · [گزارش فاز سه](https://github.com/mydsoftware/myd-bizdata/blob/main/docs/PHASE-3-OSM-ADAPTER.md) · [CI](https://github.com/mydsoftware/myd-bizdata/actions/runs/51037078809) | فاز چهار — پنل و جست‌وجو |
 | 2026-12-22 | فاز چهار — پنل، جست‌وجو، نقشه و خروجی | رابط فارسی واکنش‌گرا، FastAPI، Repository PostgreSQL، فیلتر دسته‌بندی/شهر/منطقه، نقشه Leaflet، جزئیات provenance و خروجی CSV/XLSX اضافه شد؛ tile provider قابل پیکربندی است | هر دو migration روی PostgreSQL 16 در CI اجرا شد؛ ۵۰ تست و compileall روی Python 3.11/3.12/3.13 موفق؛ تست‌های repository مستقیماً PostgreSQL را پوشش می‌دهند | [PR #3 ادغام‌شده](https://github.com/mydsoftware/myd-bizdata/pull/3) · [گزارش فاز چهار](https://github.com/mydsoftware/myd-bizdata/blob/main/docs/PHASE-4-DASHBOARD.md) · [CI](https://github.com/mydsoftware/myd-bizdata/actions/runs/51153821149) | فاز پنج — زمان‌بندی، پایش و ingestion پایدار |
+| 2026-12-22 | فاز پنج — ingestion، صف، زمان‌بندی و پایش | ذخیره‌سازی تراکنشی/idempotent، صف و schedule PostgreSQL، Worker مستقل، source health، run history، business change history، CLI و API پایش؛ OSM پیش‌فرض غیرفعال و endpoint pin شده | هر سه migration روی PostgreSQL 16؛ ۶۰ تست و compileall روی Python 3.11/3.12/3.13 موفق؛ تست idempotency، history، queue serialization، source gate و Worker | [PR #4 ادغام‌شده](https://github.com/mydsoftware/myd-bizdata/pull/4) · [گزارش فاز پنج](https://github.com/mydsoftware/myd-bizdata/blob/main/docs/PHASE-5-INGESTION.md) · [CI](https://github.com/mydsoftware/myd-bizdata/actions/runs/51157319225) | فاز شش — اشتراک، API و MVP درآمدزا |
 
 ## تصمیم‌ها و تاریخچه
 | تاریخ | تصمیم یا تغییر | دلیل |
