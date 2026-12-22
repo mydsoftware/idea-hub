@@ -206,3 +206,96 @@ SHAها از نتیجه جست‌وجوی آخرین کامیت در مخزن د
 فاز صفر از نظر کشف مخازن و مستندسازی اولیه تکمیل است؛ اما پیش از شروع پیاده‌سازی هسته، فاز یک باید قراردادها را نهایی کند و ممیزی عمیق‌تری روی مخازن عامل‌ها، Vault و Shell انجام دهد.
 
 **قانون حفظ دارایی‌ها:** تا زمان تصمیم جداگانه و تأیید تست، هیچ مخزن موجود حذف، archive، rename، انتقال یا merge نمی‌شود.
+
+---
+## 9. تکمیل ممیزی سطح مخزن برای همه 51 مخزن — 2026-12-22
+
+### روش و محدودیت
+فهرست GitHub دوباره دریافت شد: 51 مخزن (40 عمومی، 11 خصوصی). README تمام 51 مخزن درخواست و بررسی شد؛ خطاهای 404 و مخزن خالی ثبت شدند. برای پنج مخزن محوری آخرین SHA و endpoint وضعیت commit دوباره بررسی شد. این ممیزی در سطح metadata، مستندات و نمونه‌برداری کد است؛ در این نشست امکان clone/tree traversal و اجرای کد در runner فراهم نبود. بنابراین ادعای ممیزی خط‌به‌خط سورس یا اجرای تست واقعی نداریم. آرایه status خالی برای پنج commit، نتیجه موفق یا ناموفق CI را اثبات نمی‌کند.
+
+### ماتریس 51 مخزن
+
+| # | مخزن | نقش/دسته | وضعیت و تصمیم اولیه |
+|---:|---|---|---|
+| 1 | prompt-decorators | ابزار مهندسی پرامپت | README موجود؛ ابزار جانبی، نه Runtime |
+| 2 | AI-Crypto-Trader | تحلیل بازار رمزارز | README موجود؛ محصول مالی مستقل؛ معامله خودکار طبق README خاموش |
+| 3 | PhonixCutAI | بهینه‌سازی برش ورق | README موجود، خصوصی؛ benchmark هندسی لازم |
+| 4 | estelamat | خدمات/استعلام ملکی | README دریافت نشد؛ سورس و مستندات جایگزین بررسی شود |
+| 5 | MobileCameraAI | کلاینت دوربین ONVIF/RTSP | README موجود؛ محصول Android مستقل |
+| 6 | satellite-corporate-website | WordPress شرکتی | README موجود، خصوصی؛ محصول مستقل |
+| 7 | wp-ai-os | AI وردپرس | README دریافت نشد؛ نقش و وضعیت نامشخص |
+| 8 | arayeshi-website | فروشگاه Lunara Beauty | README موجود، خصوصی؛ محصول مستقل، داده دمو از واقعی جدا |
+| 9 | pptx | نامشخص | مخزن خالی؛ فعلاً دارایی قابل ممیزی ندارد |
+| 10 | AI-Agent-Manager | مدیریت و هماهنگی عامل‌ها | README موجود؛ نامزد Orchestrator؛ ریسک auth و اجرای ابزار |
+| 11 | GitHub-Autonomous-Agent | عامل ابری GitHub Actions | README موجود؛ Job Runner مستقل |
+| 12 | AI-Website-Builder | سازنده وب‌سایت AI | خصوصی؛ مستندات اولیه موجود؛ ممیزی سورس لازم |
+| 13 | AI-Document-Converter | پردازش سند و رسانه | README موجود؛ سرویس تخصصی؛ وفاداری DOCX نیازمند تست |
+| 14 | SheepMonitor | مدیریت دامداری | README موجود؛ محصول مستقل |
+| 15 | AI-SiteCheck | تحلیل وب‌سایت SaaS | README موجود؛ auth و persistence در نقشه راه |
+| 16 | ai-agent-manager-platform | پلتفرم Agent | README بسیار کوتاه؛ شفافیت ناکافی |
+| 17 | ai-agent-manager-platform-orkas | Agent Workforce | README موجود؛ نامزد معماری، مستقل از مخزن پایه |
+| 18 | opencode-mobile-github | OpenCode روی Codespaces | README موجود؛ وابسته به محیط ابری |
+| 19 | aether-wordpress-theme | قالب WordPress/WooCommerce | README موجود؛ امنیت importer و REST بررسی شود |
+| 20 | gold-market-ai | داشبورد طلا و ارز | README موجود؛ scraping از TGJU ریسک پایداری |
+| 21 | PersianCalendarWatch | تقویم شمسی Tizen | README موجود؛ ابزار مستقل و آفلاین |
+| 22 | open-source-opportunity-radar | کشف فرصت متن‌باز | README موجود؛ هم‌پوشانی دامنه با Vault |
+| 23 | myd-open-source-vault | SDK و تحلیل Open Source | README موجود؛ نامزد دارایی Core؛ اختلاف مجوز نیازمند رفع |
+| 24 | myd-shell | Process/Command Runtime | README موجود؛ نامزد Process Runtime؛ Sandbox نیست |
+| 25 | freebuff-skills | Skill/ابزار | README دریافت نشد؛ هدف، منبع و مجوز روشن شود |
+| 26 | persian-voice-assistant | دستیار صوتی Android | README موجود؛ محصول مستقل؛ مجوز ابزار و حریم خصوصی |
+| 27 | kids-number-dice | بازی کودک | README موجود، خصوصی؛ محصول مستقل؛ حریم خصوصی داده کودک |
+| 28 | LocalAI-Studio | مدیریت مدل محلی | README موجود؛ نامزد Local Model Node |
+| 29 | docker-ubuntu-free | Ubuntu روی Railway | README موجود؛ زیرساخت جانبی؛ دسترسی SSH عمومی ریسک دارد |
+| 30 | OpenStory-Children | داستان/کمیک کودک | README موجود؛ QA کودک و E2E لازم |
+| 31 | openui | Generative UI | README موجود؛ منشأ فورک و LICENSE upstream بررسی شود |
+| 32 | 35541478172-948531 | فروشگاه فارسی RTL | README موجود، خصوصی؛ نام‌گذاری محصول و اتصال به ایده لازم |
+| 33 | 35542300730-949850 | فروشگاه فارسی RTL | README موجود، خصوصی؛ احتمال هم‌پوشانی با فروشگاه‌های دیگر |
+| 34 | python-mastery | آموزش تعاملی Python | README موجود؛ اعتبارسنجی دیتاست و تست‌ها |
+| 35 | 36273217648-281457 | فروشگاه فارسی RTL | README موجود، خصوصی؛ نام‌گذاری محصول و اتصال به ایده لازم |
+| 36 | 38726832862-334895 | فروشگاه فارسی RTL | README موجود، خصوصی؛ نام‌گذاری محصول و اتصال به ایده لازم |
+| 37 | real-estate-academy | آموزش مشاور املاک | README موجود؛ محتوای حقوقی با منبع و تاریخ اعتبار |
+| 38 | kids-alphabet-numbers-audio | آموزش کودک | README دریافت نشد؛ سورس بررسی شود |
+| 39 | cabinet | ابزار/محصول کابینت | README دریافت نشد؛ سورس بررسی شود |
+| 40 | karsabt | خدمات ثبتی | README موجود؛ انتشار عمومی تا تست عملی تأیید نشده |
+| 41 | ElectroLab-AI | آزمایشگاه الکترونیک | README موجود؛ PASS نرم‌افزاری تأیید ایمنی فیزیکی نیست |
+| 42 | amlak-divar | استخراج آگهی املاک | README موجود؛ API غیررسمی و محدودیت پلتفرم |
+| 43 | agent-divar | کمپین و سرنخ دیوار | README موجود؛ رضایت و حریم خصوصی؛ بدون پیام خودکار |
+| 44 | karsabt-browser | مرورگر کارثبت | مستندات قبلی؛ امنیت پروفایل و نشست بررسی شود |
+| 45 | free-claude-code | ابزار/هارنس کدنویسی | مستندات قبلی؛ منشأ و مجوز بررسی شود |
+| 46 | 47554609653-726050 | فروشگاه فارسی RTL | README موجود، خصوصی؛ نام‌گذاری محصول و اتصال به ایده لازم |
+| 47 | opencode | Coding Agent Runtime | مستندات قبلی؛ حفظ مستقل؛ شاخه پیش‌فرض dev |
+| 48 | crm-real-state | CRM املاک | مستندات قبلی؛ کنترل نقش و حفاظت مدارک |
+| 49 | PersianTTS-Audiobook-Studio | TTS فارسی | README موجود؛ کیفیت و مجوز مدل‌ها نیازمند آزمون |
+| 50 | divar-browser | مرورگر و گردش‌کار دیوار | README موجود؛ رضایت‌محور؛ عدم دور زدن CAPTCHA/429 |
+| 51 | idea-hub | ثبت و مدیریت ایده‌ها | README موجود؛ مرجع governance و چرخه توسعه |
+
+### یافته‌های کلان تکمیلی
+1. خوشه Agent شامل AI-Agent-Manager، ai-agent-manager-platform، Orkas، GitHub-Autonomous-Agent، OpenCode و MYD Shell است؛ نقش‌ها یکسان نیستند و باید از قراردادهای Agent/Tool/Job/Event/Runtime استفاده کنند، نه ادغام فیزیکی شتاب‌زده.
+2. خوشه AI محلی شامل LocalAI-Studio، OpenCode، AI-Agent-Manager و Vault AI Core است؛ Model Gateway و Node Adapter قرارداد مشترک مناسب‌تری از انتقال سورس‌اند.
+3. خوشه املاک شامل amlak-divar، agent-divar، divar-browser، crm-real-state، estelamat و real-estate-academy است؛ نقش‌ها متفاوت‌اند (استخراج، کمپین، مرورگر، CRM، استعلام، آموزش) و باید مستقل بمانند.
+4. مخازن عددی خصوصی متعدد، طبق READMEهای قابل دریافت، فروشگاه‌های فارسی RTL هستند؛ قبل از هر تصمیم باید نام محصول، پرونده Idea Hub و وضعیت تکراری/مستقل آن‌ها مشخص شود.
+5. openui و docker-ubuntu-free READMEهایی با ارجاع به منبع/مالک دیگری دارند؛ منشأ کد، تفاوت فورک، LICENSE و attribution باید پیش از استفاده مجدد بررسی شود.
+6. READMEهای قابل دریافت نبودند: estelamat، wp-ai-os، freebuff-skills، kids-alphabet-numbers-audio و cabinet. مخزن pptx خالی گزارش شد. ai-agent-manager-platform نیز README بسیار مختصر دارد.
+7. موارد امنیتی اولویت‌دار همچنان اجرای فرمان بدون Sandbox در MYD Shell، fail-closed کردن احراز هویت AI-Agent-Manager، مدیریت Secretها، مجوزهای ابزار و حفاظت داده‌های شخصی/مشتری است.
+
+### آخرین کامیت پنج مخزن محوری و وضعیت status
+- myd-shell: 36ed794846fe29a65beca9d4c47bccd142f9ea45 — 2026-11-19
+- AI-Agent-Manager: 0520c0c717272e4823688f864d1b9c210ab609db — 2026-12-05
+- GitHub-Autonomous-Agent: 496e8e1d65e869451594c506e3652af6502cc4f8 — 2026-12-05
+- ai-agent-manager-platform-orkas: f52e423ba016275032c36d1d7ffcec0a9d87cdf0 — 2026-08-26
+- myd-open-source-vault: 35180402f0d1b20c9e22f7746ef89dfbc4b28bd5 — 2026-09-02
+
+برای هر پنج SHA، endpoint وضعیت commit آرایه status خالی برگرداند. این پاسخ به‌تنهایی وضعیت GitHub Actions را مشخص نمی‌کند؛ باید workflow runها جداگانه بررسی شوند.
+
+### وضعیت تکمیل فاز صفر پس از بازبینی
+- [x] تأیید مجدد 51 مخزن و سطح دسترسی 40 عمومی / 11 خصوصی
+- [x] درخواست و بررسی README همه 51 مخزن؛ ثبت موارد 404 و مخزن خالی
+- [x] طبقه‌بندی نقش، هم‌پوشانی و ریسک اولیه همه مخازن
+- [x] مستندسازی خوشه‌های Agent، Runtime، AI محلی، وب و املاک
+- [x] بازتأیید آخرین SHA پنج مخزن محوری
+- [ ] ممیزی خط‌به‌خط سورس هر 51 مخزن؛ نیازمند clone/tree traversal و محیط اجرا
+- [ ] اجرای تست و Build واقعی تمام مخازن؛ انجام نشده
+- [ ] بررسی کامل LICENSE، SBOM، آسیب‌پذیری وابستگی‌ها و Secret scanning؛ انجام نشده
+- [ ] تست عملی UI، Android، Windows، سرویس آنلاین و سخت‌افزار؛ انجام نشده
+
+**نتیجه دقیق:** ممیزی سطح مخزن و مستندات برای هر 51 مخزن تکمیل و در این گزارش ثبت شد. ممیزی اجرایی خط‌به‌خط و اجرای تست‌ها در این نشست قابل انجام نبود و انجام‌شده اعلام نمی‌شود. هیچ مخزن، branch، فایل محصول یا دیتابیسی ادغام، حذف، archive، rename یا بازنویسی نشده است.
