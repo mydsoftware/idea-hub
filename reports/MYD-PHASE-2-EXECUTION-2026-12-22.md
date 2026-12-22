@@ -12,7 +12,7 @@
 - Branch: `main`
 - Package version: `0.1.0`
 - License: Proprietary
-- Visibility در آخرین بررسی: Public؛ درحالی‌که مشخصات اولیه Private بوده است. تغییر Visibility از ابزار GitHub این نشست ممکن نبود؛ باید در Repository Settings به Private تغییر داده شود.
+- Visibility: **Public به تصمیم صریح مالک پروژه باقی می‌ماند**. License همچنان Proprietary و All rights reserved است؛ عمومی بودن مخزن مجوز استفاده، کپی، تغییر، بازنشر یا بهره‌برداری تجاری ایجاد نمی‌کند.
 - هیچ secret یا credential واقعی در مخزن ثبت نشده است.
 
 ## پیاده‌سازی انجام‌شده
@@ -33,7 +33,9 @@
 
 ## آخرین اجرای کامل CI تأییدشده
 
-Workflow: https://github.com/mydsoftware/myd-core/actions/runs/51022240133
+Workflow کامل مبنا: https://github.com/mydsoftware/myd-core/actions/runs/51022240133
+
+آخرین CI شاخه main پس از مستندات انتشار نیز در run شماره 51022373767 با نتیجه success تأیید شد.
 
 - Ruff: موفق
 - Mypy: موفق؛ 29 فایل
@@ -49,9 +51,12 @@ Workflow: https://github.com/mydsoftware/myd-core/actions/runs/51022240133
 ## موارد باقی‌مانده برای انتشار رسمی
 
 - production hardening شامل rate limiting، credential rotation، secret manager، backup/restore و audit tamper-evidence.
+- رفع race در bootstrap یک‌باره: endpoint فعلی check-then-act دارد و برای چند worker قفل/serialization دیتابیسی ندارد؛ همچنین ایجاد tenant/principal پیش از صدور session commit می‌شود و در صورت شکست صدور token می‌تواند وضعیت نیمه‌کاره باقی بگذارد. پیگیری: [MYD Core Issue #2](https://github.com/mydsoftware/myd-core/issues/2).
+- افزودن audit event برای عملیات حساس identity؛ در ممیزی کد، تغییر وضعیت principal و صدور session جدید audit ثبت نمی‌کنند.
 - تکمیل idempotency برای مسیرهای حساس باقی‌مانده و آزمون concurrency چند worker.
 - تکمیل پوشش تست‌های PostgreSQL برای مسیرهای CRUD و آزمون concurrency چند worker؛ در حال حاضر مجموعه API پایه روی هر دو SQLite و PostgreSQL اجرا می‌شود.
 - بازبینی نهایی API، مستندات و threat model.
+- CI قبلی با `ruff --fix` و `ruff format` فایل‌های checkout را تغییر می‌داد؛ در [PR #1](https://github.com/mydsoftware/myd-core/pull/1) به `ruff check` و `ruff format --check` فقط‌خواندنی تبدیل شده است. PR در وضعیت Draft است و اجرای CI سخت‌گیرانه آن باید سبز شود.
 - ایجاد GitHub Release/Tag نسخه 0.1.0؛ عملیات ساخت Release/Tag از طریق ابزار GitHub متصل در این نشست در دسترس نبود، بنابراین انتشار رسمی هنوز انجام نشده است.
 
 ## خروجی‌ها و پیگیری
@@ -59,7 +64,9 @@ Workflow: https://github.com/mydsoftware/myd-core/actions/runs/51022240133
 - [مشخصات اجرایی MYD Core فاز دو](../architecture/MYD-CORE-IMPLEMENTATION-PLAN-V1.md)
 - [مخزن MYD Core](https://github.com/mydsoftware/myd-core)
 - [Issue پیگیری فاز دو](https://github.com/mydsoftware/idea-hub/issues/1)
-- [PR مستندات اولیه](https://github.com/mydsoftware/idea-hub/pull/2)
+- [PR مستندات اولیه Idea Hub](https://github.com/mydsoftware/idea-hub/pull/2)
+- [PR سخت‌سازی پذیرش و CI در MYD Core](https://github.com/mydsoftware/myd-core/pull/1)
+- [Issue ممیزی race در Bootstrap](https://github.com/mydsoftware/myd-core/issues/2)
 
 ## حفاظت از دارایی‌های موجود
 
