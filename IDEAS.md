@@ -52,7 +52,7 @@
 
 | IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](https://github.com/mydsoftware/idea-hub/blob/main/reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
 | IDEA-0044 | بانک اطلاعات هوشمند کسب‌وکارها (MYD BizData) | کسب‌وکار، داده و SaaS | فاز سه: Adapter اولیه OSM پیاده‌سازی شد؛ CI سه نسخه موفق | بالا | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) |
-| IDEA-0045 | آزمایشگاه مهندسی معکوس، ویرایش و بازسازی APK (MYD APK Lab) | ابزار توسعه، اندروید و مهندسی معکوس | ایده ثبت شد؛ فاز صفر اجرا نشده | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0045-myd-apk-lab.md)؛ ریپوی مستقل هنوز ایجاد نشده |
+| IDEA-0045 | آزمایشگاه مهندسی معکوس، ویرایش و بازسازی APK (MYD APK Lab) | ابزار توسعه، اندروید و مهندسی معکوس | ایده ثبت شد؛ فاز صفر اجرا نشده | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0045-myd-apk-lab.md)؛ [myd-apk-lab](https://github.com/mydsoftware/myd-apk-lab) |
 
 ## توضیحات طبقه‌بندی
 - ۴۵ ایده مستقل در نمایه وجود دارد؛ IDEA-0009 به مخزن ElectroLab-AI متصل شده است.
