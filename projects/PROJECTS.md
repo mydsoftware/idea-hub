@@ -4,6 +4,7 @@
 
 | پروژه | مخزن GitHub | ایده‌های مرتبط | توضیح |
 |---|---|---|---|
+| MYD Ecosystem | [idea-hub](https://github.com/mydsoftware/idea-hub) | IDEA-0043 | معماری مادر اکوسیستم چندسکویی؛ فعلاً سند معماری در Idea Hub است و مخزن پیاده‌سازی هسته هنوز ایجاد نشده است. |
 | Karsabt Browser | [karsabt-browser](https://github.com/mydsoftware/karsabt-browser) | IDEA-0001 | مرورگر اختصاصی برای اندروید و ویندوز با صفحه شروع و امکانات مدیریتی. |
 | Divar Browser | [divar-browser](https://github.com/mydsoftware/divar-browser) | IDEA-0002 | ابزار مرورگر و اتوماسیون تعامل با دیوار؛ شامل مدیریت پروفایل و ارسال پیام. |
 | Persian TTS Audiobook Studio | [PersianTTS-Audiobook-Studio](https://github.com/mydsoftware/PersianTTS-Audiobook-Studio) | IDEA-0003 | استودیو تولید کتاب صوتی فارسی با مدل‌های TTS و تفکیک راوی و شخصیت‌ها. |
