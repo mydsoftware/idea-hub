@@ -153,3 +153,72 @@ MYD AI Agent یک برنامه دسکتاپ مستقل برای Windows است �
 - تصمیم فنی اولیه llama.cpp sidecar داخلی است؛ binding مستقیم به‌عنوان مسیر ارتقا حفظ می‌شود.
 - هیچ کد اجرایی در این فاز تغییر نکرده است.
 - شروع فاز ۱ باید با ممیزی دقیق مخزن و ثبت baseline انجام شود.
+
+
+---
+
+# گزارش فاز ۱ — ممیزی مهندسی و نمونه اولیه Runtime ویندوز
+
+- تاریخ بررسی: 2026-12-22
+- وضعیت: **زیرساخت آزمون و مستندات ثبت شده؛ اجرای واقعی روی سخت‌افزار مرجع در انتظار است.**
+- شاخه توسعه: https://github.com/mydsoftware/opencode/tree/feat/windows-embedded-llama-runtime
+- مبنای شاخه: feature/personal-agent
+
+## ۱. یافته‌های ممیزی مخزن
+
+- مخزن mydsoftware/opencode یک fork از anomalyco/opencode است؛ شاخه پیش‌فرض آن dev و نسخه package در زمان بررسی 2.5.1 است.
+- معماری واقعی پروژه Bun/TypeScript و monorepo است؛ رابط دسکتاپ با Electron ساخته شده است. تصمیم اولیه استفاده از PySide6/Python برای بازنویسی رابط کنار گذاشته شد.
+- در packages/core/src/plugin/provider، فایل‌های local.ts، lmstudio.ts و ollama.ts وجود دارند. این providerها سرویس‌های محلی خارجی را از طریق HTTP شناسایی می‌کنند؛ به‌خودی‌خود موتور مدل را داخل OpenCode اجرا نمی‌کنند.
+- provider عمومی OpenAI-compatible در packages/ai/src/providers/openai-compatible.ts وجود دارد و برای اتصال endpoint محلی مفید است، اما برای هدف مستقل به تنهایی کافی نیست.
+- نقطه اتصال منطقی Runtime در دسکتاپ، Electron main process و مدیریت سرویس پس‌زمینه است: packages/desktop/src/main/desktop.ts، packages/desktop/src/main/service/background-service.ts، desktop-cli.ts و service-options.ts.
+- بسته‌بندی CLI و منابع دسکتاپ در packages/desktop/electron-builder.config.ts و packages/desktop/script/pack.ts مدیریت می‌شود. در مرحله ادغام باید runtime و DLLهای موردنیاز به منابع بسته‌بندی افزوده شوند.
+
+## ۲. تصمیم معماری اصلاح‌شده
+
+- هسته OpenCode و رابط Electron حفظ می‌شوند؛ بازنویسی کامل با Python/PySide6 انجام نمی‌شود.
+- llama.cpp به‌عنوان موتور استنتاج انتخاب شده است.
+- برای اثبات اولیه و کم‌ریسک، llama-server.exe به‌صورت فرایند فرزند کنترل‌شده اجرا می‌شود؛ برنامه باید start، health-check، مدیریت خطا و shutdown آن را در اختیار داشته باشد.
+- server فقط روی 127.0.0.1 و پورت پویا bind می‌شود. یک API key موقت برای هر اجرا در نظر گرفته شده است.
+- مدل GGUF فایل asset همراه بسته کامل یا فایل دانلودی مستقل است؛ مدل داخل executable اصلی کامپایل نمی‌شود.
+- مسیر ارتباط با llama-server یک رابط محلی متعلق به runtime همراه برنامه است و وابستگی به API نرم‌افزار ثالث ایجاد نمی‌کند.
+- binding مستقیم libllama می‌تواند در آینده برای کاهش overhead بررسی شود؛ برای نسخه اول sidecar قابل مدیریت و بسته‌بندی‌پذیر انتخاب شده است.
+
+## ۳. خروجی‌های ثبت‌شده در شاخه توسعه
+
+1. scripts/windows/Test-EmbeddedLlama.ps1: اسکریپت PowerShell برای شروع llama-server، بارگذاری GGUF، انتظار برای /health، دریافت مدل از /v1/models و ارسال درخواست /v1/chat/completions. فرایند در finally متوقف می‌شود.
+2. docs/local-models/WINDOWS-EMBEDDED-RUNTIME-PHASE1.fa.md: راهنمای اجرای آزمون CPU و CUDA و معیارهای پذیرش.
+3. docs/local-models/windows.fa.md: مسیر LM Studio/Ollama به‌عنوان روش legacy/compatibility مشخص شد و مسیر مستقل جدید معرفی شد.
+4. docs/personal-agent/WINDOWS-CODING-AGENT.fa.md: وضعیت واقعی Agent و عدم ادغام نهایی موتور داخلی شفاف شد.
+5. .github/workflows/windows-embedded-llama-validation.yml: بررسی syntax اسکریپت و safeguards محلی در Windows runner تعریف شد.
+
+## ۴. ممیزی امنیتی harness
+
+- bind فقط روی loopback انجام می‌شود.
+- API key تصادفی برای همان اجرای آزمایشی ساخته می‌شود.
+- ابزارهای فایل، shell و agent mode موتور llama.cpp فعال نمی‌شوند.
+- stdout و stderr در پوشه موقت نگهداری می‌شوند.
+- توقف فرایند در finally انجام می‌شود.
+- اسکریپت فقط inference متنی را آزمایش می‌کند و هنوز tool calling یا چرخه Agent را اثبات نمی‌کند.
+
+## ۵. وضعیت تست و محدودیت‌ها
+
+- فایل‌ها از GitHub دوباره خوانده و SHA آن‌ها بررسی شده است.
+- اجرای واقعی PowerShell روی Windows runner یا Surface Book 3 در این مرحله تأیید نشده است؛ برای workflow تازه run قابل مشاهده‌ای برنگشت.
+- بنابراین syntax/runtime script، load مدل، پاسخ chat، CUDA، مصرف RAM/VRAM و سرعت توکن هنوز تست اجرایی تأییدشده محسوب نمی‌شوند.
+- اجرای واقعی روی Surface Book 3 با build CPU و سپس CUDA، گام ضروری برای بستن فاز ۱ است.
+
+## ۶. نتیجه فاز ۱
+
+**وضعیت: پیاده‌سازی harness و ممیزی معماری انجام شده؛ فاز ۱ از نظر پذیرش نهایی باز است.**
+
+برای تکمیل پذیرش، باید اسکریپت روی سیستم Windows مرجع با مسیر واقعی llama-server.exe و یک GGUF اجرا شود و خروجی کامل CPU و در صورت امکان CUDA، به همراه نسخه build، اندازه مدل، Context، GPU layers، زمان بارگذاری و سرعت تولید ثبت گردد.
+
+## ۷. دامنه فاز ۲ پس از قبولی
+
+- ایجاد Process Manager در Electron main process.
+- تشخیص معماری x64 و قابلیت GPU.
+- مسیر ذخیره مدل‌ها و runtime در فضای کاربر.
+- مدیریت port، secret، readiness، crash، timeout و shutdown.
+- تزریق endpoint کنترل‌شده به OpenCode background service.
+- اتصال Model Center و provider انتخاب‌شده به runtime داخلی.
+- بسته‌بندی runtime CPU/CUDA و بررسی مجوزهای بازتوزیع.
