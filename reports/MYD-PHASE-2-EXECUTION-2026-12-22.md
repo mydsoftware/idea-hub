@@ -33,23 +33,24 @@
 
 ## آخرین اجرای کامل CI تأییدشده
 
-Workflow: https://github.com/mydsoftware/myd-core/actions/runs/51021733346
+Workflow: https://github.com/mydsoftware/myd-core/actions/runs/51022240133
 
 - Ruff: موفق
 - Mypy: موفق؛ 29 فایل
 - Alembic clean migration روی SQLite: موفق
 - Alembic clean migration روی PostgreSQL 16: موفق
 - Docker image build: موفق
-- Pytest: **19 passed**
-- Coverage: **86%**
+- Pytest روی SQLite: **19 passed**
+- Pytest روی PostgreSQL 16: **19 passed**
+- Coverage (SQLite run): **86%**
 
-آخرین commit کد آزموده‌شده: `fd41a6d552bdd5ae37576bbc9af39c2742c7db4a`.
+آخرین CI کامل روی commit `28496ad98fb16ed0bdc16b57a9b461db9e58b8f1` اجرا و سبز شده است.
 
 ## موارد باقی‌مانده برای انتشار رسمی
 
 - production hardening شامل rate limiting، credential rotation، secret manager، backup/restore و audit tamper-evidence.
 - تکمیل idempotency برای مسیرهای حساس باقی‌مانده و آزمون concurrency چند worker.
-- تست PostgreSQL برای CRUD و tenant isolation؛ در حال حاضر migration smoke test روی PostgreSQL اجرا می‌شود و تست‌های API عمدتاً SQLite هستند.
+- تکمیل پوشش تست‌های PostgreSQL برای مسیرهای CRUD و آزمون concurrency چند worker؛ در حال حاضر مجموعه API پایه روی هر دو SQLite و PostgreSQL اجرا می‌شود.
 - بازبینی نهایی API، مستندات و threat model.
 - ایجاد GitHub Release/Tag نسخه 0.1.0؛ عملیات ساخت Release/Tag از طریق ابزار GitHub متصل در این نشست در دسترس نبود، بنابراین انتشار رسمی هنوز انجام نشده است.
 
