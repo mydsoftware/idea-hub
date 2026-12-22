@@ -228,6 +228,6 @@ myd-core/
 - Workflow: https://github.com/mydsoftware/myd-core/actions/runs/51022240133
 - وضعیت: **Implementation baseline complete; release acceptance in progress**.
 - موارد باقی‌مانده: production hardening، اصلاح race در one-time bootstrap (Issue #2)، تکمیل audit coverage و idempotency مسیرهای حساس، اجرای CI سخت‌گیرانه read-only در PR #1 و انتشار GitHub Release/Tag نسخه 0.1.0.
-- ممیزی کد نشان داد bootstrap check-then-act بدون serialization دیتابیسی دارد و commit ایجاد tenant/principal از صدور session جداست؛ همچنین تغییر وضعیت principal و صدور session جدید در حال حاضر audit event تولید نمی‌کنند.
+- ممیزی کد نشان داد bootstrap check-then-act بدون serialization دیتابیسی دارد و commit ایجاد tenant/principal از صدور session جداست؛ همچنین تغییر وضعیت principal، صدور session جدید و bootstrap در حال حاضر audit event تولید نمی‌کنند. پیگیری: [Issue #3](https://github.com/mydsoftware/myd-core/issues/3).
 - Visibility مخزن به تصمیم صریح مالک **Public باقی می‌ماند** و مجوز آن **Proprietary** است؛ Public بودن به معنی اعطای حق استفاده مجدد، کپی، تغییر یا توزیع نیست.
 - هیچ سورس محصولی تغییر نکرده است.
