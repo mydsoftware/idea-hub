@@ -29,7 +29,7 @@
 ## برنامه اکوسیستم MYD (IDEA-0043)
 - [x] فاز صفر: فهرست‌برداری ۵۱ مخزن قابل مشاهده و ممیزی اولیه مستندات منتخب
 - [x] ثبت پرونده IDEA-0043 و گزارش ممیزی
-- [ ] فاز یک: تکمیل ممیزی عمیق، تعیین مرز ماژول‌ها و تصویب قراردادهای API/Event/Agent/Tool/Model
+- [x] فاز یک: ممیزی عمیق پنج مخزن محوری، تعیین مرز ماژول‌ها، قراردادهای canonical و معماری هدف
 - [ ] فاز دو: تعیین/ساخت MYD Core و Registry پس از تصویب فاز یک
 - [ ] فاز سه: سخت‌سازی MYD Shell و قرارداد Process Runtime
 - [ ] فاز چهار: اتصال Agent Runtime و Model Gateway
@@ -38,4 +38,4 @@
 - [ ] فاز هفت: Workflow، همگام‌سازی و اتوماسیون
 - [ ] فاز هشت: آزمون یکپارچه، امنیت و انتشار نسخه پایدار
 
-گزارش فاز صفر: [MYD-ECOSYSTEM-AUDIT-2026-12-22.md](../reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md)
+گزارش فاز صفر: [MYD-ECOSYSTEM-AUDIT-2026-12-22.md](../reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md)\n\nخروجی‌های فاز یک:\n- [ممیزی عمیق AS-IS](../reports/MYD-PHASE-1-ASIS-DEEP-AUDIT-2026-12-22.md)\n- [معماری هدف v1](../architecture/MYD-TARGET-ARCHITECTURE-V1.md)\n- [قراردادهای canonical v1](../architecture/MYD-CONTRACTS-V1.md)
