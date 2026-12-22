@@ -47,7 +47,7 @@
 | IDEA-0041 | وب‌اپ آموزشی الفبا و اعداد کودکان همراه صوت | آموزش کودک | ثبت‌شده از ریپو؛ شرح موقت | تعیین‌نشده | [kids-alphabet-numbers-audio](https://github.com/mydsoftware/kids-alphabet-numbers-audio) |
 | IDEA-0042 | محاسبه‌گر قیمت کابینت‌سازی | ابزار کسب‌وکار | ثبت‌شده از ریپو | تعیین‌نشده | [cabinet](https://github.com/mydsoftware/cabinet) |
 | IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](https://github.com/mydsoftware/idea-hub/blob/main/reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
-| IDEA-0044 | بانک اطلاعات هوشمند کسب‌وکارها (MYD BizData) | کسب‌وکار، داده و SaaS | فاز چهار: پنل، API، جست‌وجو، نقشه و خروجی؛ CI PostgreSQL سه نسخه موفق | بالا | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) |
+| IDEA-0044 | بانک اطلاعات هوشمند کسب‌وکارها (MYD BizData) | کسب‌وکار، داده و SaaS | فاز پنج: ingestion، Worker، صف زمان‌بندی، تاریخچه و پایش؛ ۶۰ تست PostgreSQL سه نسخه موفق | بالا | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) |
 | IDEA-0045 | آزمایشگاه مهندسی معکوس، ویرایش و بازسازی APK (MYD APK Lab) | ابزار توسعه، اندروید و مهندسی معکوس | ایده ثبت شد؛ فاز صفر اجرا نشده | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0045-myd-apk-lab.md)؛ [myd-apk-lab](https://github.com/mydsoftware/myd-apk-lab) |
 
 ## توضیحات طبقه‌بندی
