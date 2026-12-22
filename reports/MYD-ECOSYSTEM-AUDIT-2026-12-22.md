@@ -116,6 +116,7 @@
 ### 4.5 MYD Open Source Vault و Opportunity Radar
 - Vault در README بسته‌های `@myd/ai-core`، `@myd/agent-sdk`، `@myd/i18n` و `@myd/jalali` را معرفی می‌کند.
 - packageهای AI Core و Agent SDK دارای package.json مستقل و نسخه 0.1.0 هستند؛ AI Core provider-agnostic معرفی شده است.
+- اختلاف مجوز نیازمند رفع است: package.json ریشه Vault مجوز ISC دارد، درحالی‌که packageهای داخلی AI Core و Agent SDK مجوز MIT اعلام می‌کنند. پیش از مصرف یا انتشار بسته‌ها باید مرز مالکیت، فایل‌های LICENSE و سازگاری مجوزها روشن شود.
 - README Vault تعداد 154 تست موفق را اعلام می‌کند؛ این تست‌ها در ممیزی حاضر اجرا نشده‌اند.
 - Opportunity Radar فقط GitHub/open-source را هدف می‌گیرد و README آن وضعیت repository initialized و پیاده‌سازی تدریجی را اعلام می‌کند.
 - تصمیم: پیش از ایجاد SDK یا AI Gateway جدید، بسته‌های Vault باید بررسی و در صورت کیفیت/تست/مجوز مناسب به‌عنوان دارایی قابل استفاده ارزیابی شوند. دامنه Radar توسعه‌یافته می‌تواند کشف فرصت‌های عمومی بازار باشد و Vault موتور/منبع تحلیل Open Source باقی بماند. این تفکیک نیازمند بررسی کد است.
