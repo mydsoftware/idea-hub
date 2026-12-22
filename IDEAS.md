@@ -7,7 +7,7 @@
 | IDEA-0001 | مرورگر اختصاصی با امکانات مدیریتی | نرم‌افزار | در حال توسعه | بالا | [karsabt-browser](https://github.com/mydsoftware/karsabt-browser) |
 | IDEA-0002 | ارسال پیام دیوار با پروفایل‌های مستقل | اتوماسیون | در حال طراحی | بالا | [divar-browser](https://github.com/mydsoftware/divar-browser) |
 | IDEA-0003 | استودیو تولید کتاب صوتی فارسی با راوی و شخصیت‌ها | هوش مصنوعی | در حال توسعه | بالا | [PersianTTS-Audiobook-Studio](https://github.com/mydsoftware/PersianTTS-Audiobook-Studio) |
-| IDEA-0004 | MYD AI Agent؛ دستیار عمومی و Coding Agent با موتور مدل داخلی | هوش مصنوعی و دسکتاپ | فاز صفر تکمیل شد؛ فاز ۱ در انتظار شروع | بالا | [opencode](https://github.com/mydsoftware/opencode)؛ [گزارش معماری](reports/MYD-AI-AGENT-ARCHITECTURE-2026-12-22.md) |
+| IDEA-0004 | MYD AI Agent؛ دستیار عمومی و Coding Agent با موتور مدل داخلی | هوش مصنوعی و دسکتاپ | فاز صفر تکمیل؛ فاز ۱: harness ثبت شد، آزمون سخت‌افزار مرجع باز است | بالا | [opencode](https://github.com/mydsoftware/opencode)؛ [شاخه Runtime](https://github.com/mydsoftware/opencode/tree/feat/windows-embedded-llama-runtime)؛ [گزارش معماری](reports/MYD-AI-AGENT-ARCHITECTURE-2026-12-22.md) |
 | IDEA-0005 | CRM املاک آفلاین‌اول | نرم‌افزار | در حال توسعه | بالا | [crm-real-state](https://github.com/mydsoftware/crm-real-state) |
 | IDEA-0006 | جمع‌آوری و پایش آگهی‌های املاک دیوار | اتوماسیون | در حال توسعه | متوسط | [amlak-divar](https://github.com/mydsoftware/amlak-divar) |
 | IDEA-0007 | وب‌سایت و خدمات ثبت کارثبت | کسب‌وکار | در حال توسعه | متوسط | [karsabt](https://github.com/mydsoftware/karsabt) |
