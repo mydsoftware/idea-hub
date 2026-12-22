@@ -223,10 +223,9 @@ myd-core/
 به‌روزرسانی در تاریخ 2026-12-22:
 
 - مخزن مستقل `mydsoftware/myd-core` ایجاد شده است: https://github.com/mydsoftware/myd-core
-- پیاده‌سازی در شاخه `main` آغاز شده و پنج ماژول دامنه‌ای نسخه اولیه دارند.
-- CI شامل Ruff، Mypy، Alembic migration smoke test و Pytest است.
-- آخرین اجرای کامل تأییدشده پیش از آخرین تغییرات: Ruff موفق، Mypy موفق، migration موفق، 13 تست موفق و coverage برابر 82%.
-- وضعیت فاز دو: **In Progress**؛ پذیرش نهایی و release 0.1.0 هنوز انجام نشده است.
-- Visibility مخزن در زمان آخرین بررسی Public است، درحالی‌که تنظیم موردنظر Private بوده؛ تغییر Visibility باید در GitHub Repository Settings انجام شود.
-- موارد باقیمانده در گزارش اجرا و Issue #1 ثبت شده‌اند.
+- پنج ماژول پایه، REST API، tenant isolation، RBAC اولیه، system configuration precedence، idempotency پایه، audit trail، SQLite/PostgreSQL migrations و Docker baseline پیاده‌سازی شده‌اند.
+- آخرین CI کامل تأییدشده: Ruff موفق، Mypy موفق در 29 فایل، SQLite migration موفق، PostgreSQL 16 migration موفق، Docker image build موفق، 19 تست موفق و coverage برابر 86%.
+- وضعیت: **Implementation baseline complete; release acceptance in progress**.
+- موارد باقی‌مانده: production hardening، تست CRUD روی PostgreSQL و cross-tenant matrix کامل، idempotency مسیرهای حساس باقی‌مانده و انتشار GitHub Release/Tag نسخه 0.1.0.
+- Visibility مخزن در آخرین بررسی Public است، درحالی‌که تنظیم موردنظر Private بوده؛ تغییر آن باید در GitHub Repository Settings انجام شود.
 - هیچ سورس محصولی تغییر نکرده است.
