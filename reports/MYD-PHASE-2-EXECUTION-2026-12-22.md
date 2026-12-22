@@ -56,7 +56,7 @@ Workflow کامل مبنا: https://github.com/mydsoftware/myd-core/actions/runs
 - تکمیل idempotency برای مسیرهای حساس باقی‌مانده و آزمون concurrency چند worker.
 - تکمیل پوشش تست‌های PostgreSQL برای مسیرهای CRUD و آزمون concurrency چند worker؛ در حال حاضر مجموعه API پایه روی هر دو SQLite و PostgreSQL اجرا می‌شود.
 - بازبینی نهایی API، مستندات و threat model.
-- CI قبلی با `ruff --fix` و `ruff format` فایل‌های checkout را تغییر می‌داد؛ در [PR #1](https://github.com/mydsoftware/myd-core/pull/1) به `ruff check` و `ruff format --check` فقط‌خواندنی تبدیل شده است. PR در وضعیت Draft است و اجرای CI سخت‌گیرانه آن باید سبز شود.
+- CI قبلی با `ruff --fix` و `ruff format` فایل‌های checkout را تغییر می‌داد؛ در [PR #1](https://github.com/mydsoftware/myd-core/pull/1) به `ruff check` و `ruff format --check` فقط‌خواندنی تبدیل شده است. اجرای اولِ بررسی فقط‌خواندنی 11 مورد lint/format پنهان‌شده توسط auto-fix را آشکار کرد؛ importها، UTC alias و چند قالب‌بندی اصلاح شده‌اند و اجرای مجدد CI در صف/در انتظار نتیجه است. PR همچنان Draft است.
 - ایجاد GitHub Release/Tag نسخه 0.1.0؛ عملیات ساخت Release/Tag از طریق ابزار GitHub متصل در این نشست در دسترس نبود، بنابراین انتشار رسمی هنوز انجام نشده است.
 
 ## خروجی‌ها و پیگیری
