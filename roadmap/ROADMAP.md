@@ -30,7 +30,7 @@
 - [x] فاز صفر: فهرست‌برداری ۵۱ مخزن قابل مشاهده و ممیزی اولیه مستندات منتخب
 - [x] ثبت پرونده IDEA-0043 و گزارش ممیزی
 - [x] فاز یک: ممیزی عمیق پنج مخزن محوری، تعیین مرز ماژول‌ها، قراردادهای canonical و معماری هدف
-- [~] فاز دو: MYD Core و Registry — baseline پنج ماژول، RBAC، config precedence، audit، idempotency، SQLite/PostgreSQL و Docker آماده؛ 19 تست API روی هر دو DB و CI سبز، production hardening و release 0.1.0 باقی است (Issue #1)
+- [~] فاز دو: MYD Core و Registry — baseline پنج ماژول، RBAC، config precedence، audit، idempotency، SQLite/PostgreSQL و Docker آماده؛ 19 تست API روی هر دو DB و CI سبز. پذیرش انتشار، hardening امنیتی و release 0.1.0 در جریان است (Idea Hub Issue #1؛ MYD Core Issue #2؛ MYD Core PR #1).
 - [ ] فاز سه: سخت‌سازی MYD Shell و قرارداد Process Runtime
 - [ ] فاز چهار: اتصال Agent Runtime و Model Gateway
 - [ ] فاز پنج: Windows Node، Android Node، Web Dashboard و Server Node
@@ -49,5 +49,7 @@
 - وضعیت: Implementation baseline complete; release acceptance in progress.
 - آخرین CI: Ruff/Mypy موفق، SQLite و PostgreSQL 16 migrations موفق، Docker build موفق، 19 تست API روی SQLite و 19 تست API روی PostgreSQL، coverage برابر 86%.
 - موارد باقیمانده: production hardening، concurrency چند worker و انتشار GitHub Release/Tag نسخه 0.1.0.
-- نکته: Visibility مخزن در آخرین بررسی Public است؛ تنظیم هدف Private بوده و نیاز به اصلاح در GitHub Settings دارد.
-- پیگیری: [Issue #1](https://github.com/mydsoftware/idea-hub/issues/1)
+- نکته: مخزن عمداً Public و مجوز آن Proprietary باقی می‌ماند؛ هیچ تغییر Visibility لازم نیست.
+- ممیزی تکمیلی: race در Bootstrap و کمبود audit coverage برای برخی عملیات identity ثبت شد.
+- CI: PR #1 سخت‌گیری read-only برای lint/format را اضافه کرده و منتظر نتیجه اجرای CI است.
+- پیگیری: [Idea Hub Issue #1](https://github.com/mydsoftware/idea-hub/issues/1)، [MYD Core Issue #2](https://github.com/mydsoftware/myd-core/issues/2)، [MYD Core PR #1](https://github.com/mydsoftware/myd-core/pull/1)
