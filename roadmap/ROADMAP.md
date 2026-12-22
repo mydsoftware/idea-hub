@@ -50,6 +50,6 @@
 - آخرین CI: Ruff/Mypy موفق، SQLite و PostgreSQL 16 migrations موفق، Docker build موفق، 19 تست API روی SQLite و 19 تست API روی PostgreSQL، coverage برابر 86%.
 - موارد باقیمانده: production hardening، concurrency چند worker و انتشار GitHub Release/Tag نسخه 0.1.0.
 - نکته: مخزن عمداً Public و مجوز آن Proprietary باقی می‌ماند؛ هیچ تغییر Visibility لازم نیست.
-- ممیزی تکمیلی: race در Bootstrap و کمبود audit coverage برای برخی عملیات identity ثبت شد.
+- ممیزی تکمیلی: race در Bootstrap ([Issue #2](https://github.com/mydsoftware/myd-core/issues/2)) و کمبود audit coverage برای عملیات identity ([Issue #3](https://github.com/mydsoftware/myd-core/issues/3)) ثبت شد.
 - CI: PR #1 سخت‌گیری read-only برای lint/format را اضافه کرده و منتظر نتیجه اجرای CI است.
 - پیگیری: [Idea Hub Issue #1](https://github.com/mydsoftware/idea-hub/issues/1)، [MYD Core Issue #2](https://github.com/mydsoftware/myd-core/issues/2)، [MYD Core PR #1](https://github.com/mydsoftware/myd-core/pull/1)
