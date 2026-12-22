@@ -51,7 +51,7 @@
 
 
 | IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](https://github.com/mydsoftware/idea-hub/blob/main/reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
-| IDEA-0044 | بانک اطلاعات هوشمند کسب‌وکارها (MYD BizData) | کسب‌وکار، داده و SaaS | آماده برنامه‌ریزی | بالا | هنوز ایجاد نشده؛ مخزن مستقل موردنیاز است |
+| IDEA-0044 | بانک اطلاعات هوشمند کسب‌وکارها (MYD BizData) | کسب‌وکار، داده و SaaS | فاز صفر در حال اجرا | بالا | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) |
 
 ## توضیحات طبقه‌بندی
 - ۴۴ ایده مستقل در نمایه وجود دارد؛ IDEA-0009 به مخزن ElectroLab-AI متصل شده است.
