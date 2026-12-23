@@ -4,7 +4,7 @@
 - **شناسه:** IDEA-0046
 - **تاریخ ثبت:** 2026-12-23
 - **دسته‌بندی:** نرم‌افزار کسب‌وکار، فروش و مدیریت مالی
-- **وضعیت:** فاز صفر و فاز یک تکمیل‌شده؛ آماده ورود به فاز دو پس از تعیین تصمیم‌های باز
+- **وضعیت:** فاز صفر تا دو از نظر تحلیل، طراحی و ایجاد زیرساخت تکمیل‌شده؛ CI و اجرای محلی نیازمند تأیید عملیاتی
 - **اولویت:** تعیین‌نشده
 - **ریپوی مرتبط:** https://github.com/mydsoftware/myd-invoice (عمومی، مستقل، ایجادشده در 2026-12-23)
 - **ریپوهای وابسته:** در زمان طراحی معماری بررسی می‌شود؛ فعلاً وابستگی قطعی تعریف نشده است.
@@ -19,7 +19,7 @@
 ## وضعیت فازها
 - [x] فاز صفر: تحلیل اولیه محصول و MVP
 - [x] فاز یک: طراحی فنی تفصیلی و ممیزی طراحی
-- [ ] فاز دو: اسکلت اجرایی، CI و محیط توسعه
+- [x] فاز دو: اسکلت اجرایی، CI و محیط توسعه (workflow ایجاد و اجرا شده؛ نتیجه نهایی باید بررسی شود)
 
 ## خلاصه ایده
 ساخت نرم‌افزاری جامع برای صدور و مدیریت انواع فاکتور و اسناد فروش، با امکانات گسترده‌تر از یک فاکتورساز معمولی و قابلیت تبادل کامل و قابل اتکای اطلاعات با فایل‌های Excel. محصول باید برای کسب‌وکارهای کوچک و متوسط قابل استفاده باشد و بتواند به‌صورت مستقل یا در قالب اکوسیستم MYD توسعه پیدا کند.
@@ -132,3 +132,14 @@
 - [ریپوی توسعه](https://github.com/mydsoftware/myd-invoice)
 - [طراحی فنی فاز یک](https://github.com/mydsoftware/myd-invoice/blob/main/docs/architecture/phase-1-technical-design.md)
 - [ممیزی فاز یک](https://github.com/mydsoftware/myd-invoice/blob/main/docs/quality/phase-1-audit.md)
+
+
+## گزارش تکمیل فاز دو (2026-12-23)
+در ریپوی توسعه، اسکلت FastAPI، تنظیمات محیطی، SQLAlchemy، endpointهای liveness/readiness، Alembic baseline، رابط اولیه React/TypeScript فارسی و RTL، Dockerfileهای backend/frontend، Compose با PostgreSQL و Nginx، Makefile، تست‌های اولیه و GitHub Actions برای backend/frontend اضافه شدند.
+
+**مستندات:**
+- [راهنمای راه‌اندازی](https://github.com/mydsoftware/myd-invoice/blob/main/docs/development/phase-2-setup.md)
+- [ممیزی فاز دو](https://github.com/mydsoftware/myd-invoice/blob/main/docs/quality/phase-2-audit.md)
+- [README ریپوی توسعه](https://github.com/mydsoftware/myd-invoice)
+
+**محدودیت تأیید:** ثبت فایل‌ها در GitHub تأیید شده است؛ اجرای واقعی Docker روی میزبان توسعه انجام نشده. workflow مربوط به CI ایجاد شده و باید نتیجه نهایی run بررسی شود. هنوز قابلیت تجاری، احراز هویت، tenant و مدل‌های دامنه ساخته نشده‌اند.
