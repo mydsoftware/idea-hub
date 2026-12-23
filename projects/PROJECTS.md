@@ -40,13 +40,12 @@
 | OpenStory Children | [OpenStory-Children](https://github.com/mydsoftware/OpenStory-Children) | IDEA-0035 | استودیوی تولید کتاب داستان و کمیک کودک. |
 | Python Mastery | [python-mastery](https://github.com/mydsoftware/python-mastery) | IDEA-0036 | محیط آموزشی تعاملی Python با ۱۱۵۵ تمرین. |
 | Real Estate Academy | [real-estate-academy](https://github.com/mydsoftware/real-estate-academy) | IDEA-0037 | آکادمی آموزش حرفه‌ای مشاور املاک. |
-
 | Agent Divar | [agent-divar](https://github.com/mydsoftware/agent-divar) | IDEA-0038 | نرم‌افزار دسکتاپ مدیریت کمپین‌ها، سرنخ‌ها و پیگیری آگهی‌های دیوار. |
-
 | Estelamat | [estelamat](https://github.com/mydsoftware/estelamat) | IDEA-0039 | ابزار پایتونی استعلام اطلاعات ملک با کد پستی. |
 | WP AI OS | [wp-ai-os](https://github.com/mydsoftware/wp-ai-os) | IDEA-0040 | افزونه WordPress؛ جزئیات محصول به دلیل نبود README نیازمند تکمیل است. |
 | Kids Alphabet Numbers Audio | [kids-alphabet-numbers-audio](https://github.com/mydsoftware/kids-alphabet-numbers-audio) | IDEA-0041 | وب‌اپ آموزشی کودک برای الفبا، اعداد و فعالیت‌های تعاملی؛ شرح موقت بر اساس تاریخچه Commitها. |
 | Cabinet | [cabinet](https://github.com/mydsoftware/cabinet) | IDEA-0042 | محاسبه‌گر قیمت کابینت‌سازی با مدیریت قیمت و ابعاد پایه. |
+| MYD WiFi Security Auditor | هنوز ایجاد نشده | IDEA-0047 | ابزار Android-first مبتنی بر Python و Termux برای کشف و ارزیابی امنیت Wi-Fi و گزارش‌دهی به مالک؛ فاز صفر هنوز آغاز نشده است. |
 
 ## مخازن خارج از فهرست پروژه‌های ایده‌محور
 این مخازن در بازبینی فعلی به‌عنوان پروژه مستقل قابل ثبت تشخیص داده نشدند یا اطلاعات کافی برای طبقه‌بندی نداشتند:
