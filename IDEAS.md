@@ -46,13 +46,14 @@
 | IDEA-0040 | افزونه هوش مصنوعی برای وردپرس | وردپرس و هوش مصنوعی | ثبت‌شده از ریپو | تعیین‌نشده | [wp-ai-os](https://github.com/mydsoftware/wp-ai-os) |
 | IDEA-0041 | وب‌اپ آموزشی الفبا و اعداد کودکان همراه صوت | آموزش کودک | ثبت‌شده از ریپو؛ شرح موقت | تعیین‌نشده | [kids-alphabet-numbers-audio](https://github.com/mydsoftware/kids-alphabet-numbers-audio) |
 | IDEA-0042 | محاسبه‌گر قیمت کابینت‌سازی | ابزار کسب‌وکار | ثبت‌شده از ریپو | تعیین‌نشده | [cabinet](https://github.com/mydsoftware/cabinet) |
-| IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](https://github.com/mydsoftware/idea-hub/blob/main/reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
+| IDEA-0043 | اکوسیستم یکپارچه MYD | معماری نرم‌افزار و هوش مصنوعی | در حال بررسی معماری | بالا | [Idea Hub / گزارش معماری](reports/MYD-ECOSYSTEM-AUDIT-2026-12-22.md) |
 | IDEA-0044 | بانک اطلاعات هوشمند کسب‌وکارها (MYD BizData) | کسب‌وکار، داده و SaaS | فاز پنج: ingestion، Worker، صف زمان‌بندی، تاریخچه و پایش؛ ۶۰ تست PostgreSQL سه نسخه موفق | بالا | [myd-bizdata](https://github.com/mydsoftware/myd-bizdata) |
 | IDEA-0045 | آزمایشگاه مهندسی معکوس، ویرایش و بازسازی APK (MYD APK Lab) | ابزار توسعه، اندروید و مهندسی معکوس | ایده ثبت شد؛ فاز صفر اجرا نشده | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0045-myd-apk-lab.md)؛ [myd-apk-lab](https://github.com/mydsoftware/myd-apk-lab) |
 | IDEA-0046 | نرم‌افزار جامع فاکتور و مدیریت فروش (MYD Invoice) | نرم‌افزار کسب‌وکار و مدیریت مالی | ایده جدید؛ نیازمند تکمیل نیازمندی‌ها | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/business/IDEA-0046-myd-invoice.md)؛ هنوز مخزن پروژه ایجاد نشده |
+| IDEA-0047 | ممیز امنیت و ارزیابی Wi-Fi اندرویدی (MYD WiFi Security Auditor) | امنیت شبکه و اندروید | ثبت‌شده؛ نیازمند برنامه‌ریزی فنی | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0047-myd-wifi-security-auditor.md)؛ مخزن پروژه هنوز ایجاد نشده |
 
 ## توضیحات طبقه‌بندی
-- ۴۶ ایده مستقل در نمایه وجود دارد.
+- ۴۷ ایده مستقل در نمایه وجود دارد.
 - وضعیت «ثبت‌شده از ریپو» یعنی README بررسی و پرونده ایجاد شده است؛ این برچسب به‌معنی تست یا تأیید مستقل قابلیت‌ها نیست.
 - مخازن خصوصی فقط از طریق نام و لینک در این ریپوی عمومی معرفی شده‌اند؛ محتوای آن‌ها در این ریپوی عمومی کپی نشده است.
 - اولویت ایده‌های جدید تا زمان تصمیم‌گیری مالک «تعیین‌نشده» است.
