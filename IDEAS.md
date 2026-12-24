@@ -51,9 +51,10 @@
 | IDEA-0045 | آزمایشگاه مهندسی معکوس، ویرایش و بازسازی APK (MYD APK Lab) | ابزار توسعه، اندروید و مهندسی معکوس | ایده ثبت شد؛ فاز صفر اجرا نشده | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0045-myd-apk-lab.md)؛ [myd-apk-lab](https://github.com/mydsoftware/myd-apk-lab) |
 | IDEA-0046 | نرم‌افزار جامع فاکتور و مدیریت فروش (MYD Invoice) | نرم‌افزار کسب‌وکار و مدیریت مالی | ایده جدید؛ نیازمند تکمیل نیازمندی‌ها | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/business/IDEA-0046-myd-invoice.md)؛ هنوز مخزن پروژه ایجاد نشده |
 | IDEA-0047 | ممیز امنیت و ارزیابی Wi-Fi اندرویدی (MYD WiFi Security Auditor) | امنیت شبکه و اندروید | ثبت‌شده؛ نیازمند برنامه‌ریزی فنی | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0047-myd-wifi-security-auditor.md)؛ مخزن پروژه هنوز ایجاد نشده |
+| IDEA-0048 | همگام‌ساز مستقل گفتگوهای دیوار با Google Sheets (MYD Divar Chat Sync) | اتوماسیون و داده | ایده ثبت شد؛ معماری سه‌محیطی تأیید شده؛ توسعه آغاز نشده | بالا | [پرونده ایده](ideas/automation/IDEA-0048-myd-divar-chat-sync.md)؛ [myd-divar-chat-sync](https://github.com/mydsoftware/myd-divar-chat-sync) |
 
 ## توضیحات طبقه‌بندی
-- ۴۷ ایده مستقل در نمایه وجود دارد.
+- ۴۸ ایده مستقل در نمایه وجود دارد.
 - وضعیت «ثبت‌شده از ریپو» یعنی README بررسی و پرونده ایجاد شده است؛ این برچسب به‌معنی تست یا تأیید مستقل قابلیت‌ها نیست.
 - مخازن خصوصی فقط از طریق نام و لینک در این ریپوی عمومی معرفی شده‌اند؛ محتوای آن‌ها در این ریپوی عمومی کپی نشده است.
 - اولویت ایده‌های جدید تا زمان تصمیم‌گیری مالک «تعیین‌نشده» است.
