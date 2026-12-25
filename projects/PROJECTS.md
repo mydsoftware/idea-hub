@@ -47,6 +47,8 @@
 | Cabinet | [cabinet](https://github.com/mydsoftware/cabinet) | IDEA-0042 | محاسبه‌گر قیمت کابینت‌سازی با مدیریت قیمت و ابعاد پایه. |
 | MYD WiFi Security Auditor | [myd-wifi-security](https://github.com/mydsoftware/myd-wifi-security) | IDEA-0047 | ابزار Android-first مبتنی بر Python و Termux؛ هسته اولیه Discovery/Analyzer/JSON Report و CI چندنسخه‌ای ایجاد شده است. |
 
+| Business Opportunity Engine | هنوز ایجاد نشده (پیشنهاد: `divar-business-opportunity-engine`) | IDEA-0049 | سامانه درآمدزای خدمات دیجیتال با استخراج کنترل‌شده از دیوار؛ اقتباس محدود از divar-browser بدون Fork و با حفظ استقلال پروژه مبدأ. |
+
 ## مخازن خارج از فهرست پروژه‌های ایده‌محور
 این مخازن در بازبینی فعلی به‌عنوان پروژه مستقل قابل ثبت تشخیص داده نشدند یا اطلاعات کافی برای طبقه‌بندی نداشتند:
 - مخازن فورک/منبع/وابستگی یا ابزارهای عمومی: `openui`، `free-claude-code`، `freebuff-skills`، `docker-ubuntu-free`.
