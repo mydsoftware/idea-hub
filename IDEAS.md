@@ -53,6 +53,8 @@
 | IDEA-0047 | ممیز امنیت و ارزیابی Wi-Fi اندرویدی (MYD WiFi Security Auditor) | امنیت شبکه و اندروید | ثبت‌شده؛ نیازمند برنامه‌ریزی فنی | تعیین‌نشده | [پرونده ایده](https://github.com/mydsoftware/idea-hub/blob/main/ideas/tools/IDEA-0047-myd-wifi-security-auditor.md)؛ مخزن پروژه هنوز ایجاد نشده |
 | IDEA-0048 | همگام‌ساز مستقل گفتگوهای دیوار با Google Sheets (MYD Divar Chat Sync) | اتوماسیون و داده | ایده ثبت شد؛ معماری سه‌محیطی تأیید شده؛ توسعه آغاز نشده | بالا | [پرونده ایده](ideas/automation/IDEA-0048-myd-divar-chat-sync.md)؛ [myd-divar-chat-sync](https://github.com/mydsoftware/myd-divar-chat-sync) |
 
+| IDEA-0049 | موتور فرصت‌یابی تجاری و فروش خودکار خدمات دیجیتال | کسب‌وکار و اتوماسیون | ایده ثبت شد؛ مدل کسب‌وکار و MVP تثبیت شد؛ مخزن مقصد هنوز ایجاد نشده | بالا | [پرونده ایده](ideas/business/IDEA-0049-divar-business-opportunity-engine.md)؛ ریپوی مقصد هنوز ایجاد نشده |
+
 ## توضیحات طبقه‌بندی
 - ۴۸ ایده مستقل در نمایه وجود دارد.
 - وضعیت «ثبت‌شده از ریپو» یعنی README بررسی و پرونده ایجاد شده است؛ این برچسب به‌معنی تست یا تأیید مستقل قابلیت‌ها نیست.
